@@ -91,14 +91,14 @@
       "sector": "Resources"
     },
     {
-      "company": "Netflix",
-      "symbol": "NFLX",
-      "date": "2027-01-19",
+      "company": "SLB",
+      "symbol": "SLB",
+      "date": "2027-01-22",
       "bmo_amc": "TBD",
       "nasdaq_time_label": "time-not-supplied",
       "yahoo_time_label": null,
       "source": "aggregator",
-      "sector": "TMT"
+      "sector": "Resources"
     },
     {
       "company": "Fifth Third Bancorp",
@@ -201,6 +201,16 @@
       "sector": "Finance"
     },
     {
+      "company": "Netflix",
+      "symbol": "NFLX",
+      "date": "2027-01-19",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": "time-not-supplied",
+      "yahoo_time_label": null,
+      "source": "aggregator",
+      "sector": "TMT"
+    },
+    {
       "company": "IDEXX Laboratories Inc",
       "symbol": "IDXX",
       "date": "2027-01-18",
@@ -223,13 +233,13 @@
       "sector": "Pharma"
     }
   ],
-  "count": 22,
+  "count": 23,
   "missingPublic": [
     "CDPQ",
     "CPPIB"
   ],
   "tickerCount": 570,
-  "generatedAt": "2026-11-30T02:29:22Z",
+  "generatedAt": "2026-11-30T12:43:21Z",
   "irCompanies": [
     "IDEXX Laboratories Inc"
   ],
@@ -251,6 +261,7 @@
     "Morgan Stanley",
     "Netflix",
     "Prologis Inc",
+    "SLB",
     "TE Connectivity Ltd",
     "Teledyne Technologies Inc",
     "Truist Financial",

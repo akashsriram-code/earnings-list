@@ -17,16 +17,26 @@
       "nasdaq_time_label": "time-not-supplied",
       "yahoo_time_label": null,
       "source": "aggregator"
+    },
+    {
+      "company": "SLB",
+      "symbol": "SLB",
+      "date": "2027-01-22",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": "time-not-supplied",
+      "yahoo_time_label": null,
+      "source": "aggregator"
     }
   ],
-  "count": 2,
+  "count": 3,
   "missingPublic": [],
   "tickerCount": 98,
-  "generatedAt": "2026-11-30T02:29:19Z",
+  "generatedAt": "2026-11-30T12:43:19Z",
   "irCompanies": [],
   "fallbackCompanies": [
     "Halliburton",
-    "Kinder Morgan"
+    "Kinder Morgan",
+    "SLB"
   ],
   "week": {
     "id": "2027-01-18",
