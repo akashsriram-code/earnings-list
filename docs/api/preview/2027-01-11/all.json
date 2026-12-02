@@ -1,14 +1,14 @@
 {
   "records": [
     {
-      "company": "JPMorgan",
-      "symbol": "JPM",
+      "company": "Delta Air",
+      "symbol": "DAL",
       "date": "2027-01-12",
       "bmo_amc": "TBD",
       "nasdaq_time_label": "time-not-supplied",
       "yahoo_time_label": null,
       "source": "aggregator",
-      "sector": "Finance"
+      "sector": "Manufacturing"
     },
     {
       "company": "Citigroup",
@@ -31,15 +31,13 @@
       "sector": "Finance"
     },
     {
-      "company": "Citigroup",
-      "symbol": "C",
+      "company": "JPMorgan",
+      "symbol": "JPM",
       "date": "2027-01-14",
-      "bmo_amc": "11:00 AM EST",
-      "nasdaq_time_label": null,
+      "bmo_amc": "TIME-PRE-MARKET",
+      "nasdaq_time_label": "time-pre-market",
       "yahoo_time_label": null,
-      "ir_time_label": "11:00 AM EST",
-      "ir_source_url": "https://www.citigroup.com/global/investors",
-      "source": "investor_relations",
+      "source": "aggregator",
       "sector": "Finance"
     },
     {
@@ -101,28 +99,16 @@
       "yahoo_time_label": null,
       "source": "aggregator",
       "sector": "Finance"
-    },
-    {
-      "company": "Delta Air",
-      "symbol": "DAL",
-      "date": "2027-01-12",
-      "bmo_amc": "TBD",
-      "nasdaq_time_label": "time-not-supplied",
-      "yahoo_time_label": null,
-      "source": "aggregator",
-      "sector": "Manufacturing"
     }
   ],
-  "count": 11,
+  "count": 10,
   "missingPublic": [
     "CDPQ",
     "CPPIB"
   ],
   "tickerCount": 570,
-  "generatedAt": "2026-12-01T05:27:23Z",
-  "irCompanies": [
-    "Citigroup"
-  ],
+  "generatedAt": "2026-12-02T00:50:51Z",
+  "irCompanies": [],
   "fallbackCompanies": [
     "Bank of America",
     "Citigroup",

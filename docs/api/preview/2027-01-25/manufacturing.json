@@ -1,6 +1,33 @@
 {
   "records": [
     {
+      "company": "Alexandria Real Estate Equities Inc",
+      "symbol": "ARE",
+      "date": "2027-01-25",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": "time-not-supplied",
+      "yahoo_time_label": null,
+      "source": "aggregator"
+    },
+    {
+      "company": "Nucor Corp",
+      "symbol": "NUE",
+      "date": "2027-01-25",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": "time-not-supplied",
+      "yahoo_time_label": null,
+      "source": "aggregator"
+    },
+    {
+      "company": "Steel Dynamics",
+      "symbol": "STLD",
+      "date": "2027-01-25",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": "time-not-supplied",
+      "yahoo_time_label": null,
+      "source": "aggregator"
+    },
+    {
       "company": "UPS",
       "symbol": "UPS",
       "date": "2027-01-26",
@@ -23,15 +50,19 @@
       "source": "investor_relations"
     }
   ],
-  "count": 2,
+  "count": 5,
   "missingPublic": [],
   "tickerCount": 115,
-  "generatedAt": "2026-12-01T05:27:47Z",
+  "generatedAt": "2026-12-02T00:51:24Z",
   "irCompanies": [
     "Southwest Airlines Co",
     "UPS"
   ],
-  "fallbackCompanies": [],
+  "fallbackCompanies": [
+    "Alexandria Real Estate Equities Inc",
+    "Nucor Corp",
+    "Steel Dynamics"
+  ],
   "week": {
     "id": "2027-01-25",
     "start_date": "2027-01-25",

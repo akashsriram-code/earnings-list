@@ -1,56 +1,21 @@
 {
   "records": [
     {
-      "company": "BlackBerry",
-      "symbol": "BB",
-      "date": "2026-12-01",
-      "bmo_amc": "TBD",
-      "nasdaq_time_label": null,
-      "yahoo_time_label": null,
-      "ir_time_label": null,
-      "ir_source_url": "https://investors.blackberry.com/",
-      "source": "investor_relations"
-    },
-    {
-      "company": "Dell",
-      "symbol": "DELL",
-      "date": "2026-12-01",
-      "bmo_amc": "11:35 AM MST",
-      "nasdaq_time_label": null,
-      "yahoo_time_label": null,
-      "ir_time_label": "11:35 am MST",
-      "ir_source_url": "https://investors.delltechnologies.com/",
-      "source": "investor_relations"
-    },
-    {
       "company": "Marvell",
       "symbol": "MRVL",
       "date": "2026-12-01",
-      "bmo_amc": "1:30 PM PST",
+      "bmo_amc": "TIME-AFTER-HOURS",
       "nasdaq_time_label": "time-after-hours",
-      "yahoo_time_label": "AMC",
-      "ir_time_label": "1:30 pm PST",
-      "ir_source_url": "https://investor.marvell.com/",
-      "source": "investor_relations"
-    },
-    {
-      "company": "Shopify",
-      "symbol": "SHOP",
-      "date": "2026-12-01",
-      "bmo_amc": "TBD",
-      "nasdaq_time_label": null,
       "yahoo_time_label": null,
-      "ir_time_label": null,
-      "ir_source_url": "https://www.shopify.com/investors",
-      "source": "investor_relations"
+      "source": "aggregator"
     },
     {
       "company": "C3.ai",
       "symbol": "AI",
       "date": "2026-12-02",
-      "bmo_amc": "TIME-AFTER-HOURS",
+      "bmo_amc": "AMC",
       "nasdaq_time_label": "time-after-hours",
-      "yahoo_time_label": null,
+      "yahoo_time_label": "AMC",
       "source": "aggregator"
     },
     {
@@ -79,27 +44,27 @@
       "company": "Salesforce",
       "symbol": "CRM",
       "date": "2026-12-02",
-      "bmo_amc": "TIME-AFTER-HOURS",
+      "bmo_amc": "AMC",
       "nasdaq_time_label": "time-after-hours",
-      "yahoo_time_label": null,
+      "yahoo_time_label": "AMC",
       "source": "aggregator"
     },
     {
       "company": "Snowflake",
       "symbol": "SNOW",
       "date": "2026-12-02",
-      "bmo_amc": "TIME-AFTER-HOURS",
+      "bmo_amc": "AMC",
       "nasdaq_time_label": "time-after-hours",
-      "yahoo_time_label": null,
+      "yahoo_time_label": "AMC",
       "source": "aggregator"
     },
     {
       "company": "VinFast",
       "symbol": "VFS",
       "date": "2026-12-02",
-      "bmo_amc": "TIME-PRE-MARKET",
+      "bmo_amc": "BMO",
       "nasdaq_time_label": "time-pre-market",
-      "yahoo_time_label": null,
+      "yahoo_time_label": "BMO",
       "source": "aggregator"
     },
     {
@@ -112,20 +77,17 @@
       "source": "aggregator"
     }
   ],
-  "count": 11,
+  "count": 8,
   "missingPublic": [],
   "tickerCount": 142,
-  "generatedAt": "2026-12-01T05:26:13Z",
+  "generatedAt": "2026-12-02T00:49:14Z",
   "irCompanies": [
-    "BlackBerry",
-    "Dell",
     "HPE",
-    "Juniper Networks",
-    "Marvell",
-    "Shopify"
+    "Juniper Networks"
   ],
   "fallbackCompanies": [
     "C3.ai",
+    "Marvell",
     "Salesforce",
     "SentinelOne",
     "Snowflake",

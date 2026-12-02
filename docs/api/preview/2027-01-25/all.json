@@ -1,6 +1,66 @@
 {
   "records": [
     {
+      "company": "Baker Hughes",
+      "symbol": "BKR",
+      "date": "2027-01-25",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": "time-not-supplied",
+      "yahoo_time_label": null,
+      "source": "aggregator",
+      "sector": "Resources"
+    },
+    {
+      "company": "Brown & Brown",
+      "symbol": "BRO",
+      "date": "2027-01-25",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": "time-not-supplied",
+      "yahoo_time_label": null,
+      "source": "aggregator",
+      "sector": "Finance"
+    },
+    {
+      "company": "W. R. Berkley Corp",
+      "symbol": "WRB",
+      "date": "2027-01-25",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": "time-not-supplied",
+      "yahoo_time_label": null,
+      "source": "aggregator",
+      "sector": "Finance"
+    },
+    {
+      "company": "Alexandria Real Estate Equities Inc",
+      "symbol": "ARE",
+      "date": "2027-01-25",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": "time-not-supplied",
+      "yahoo_time_label": null,
+      "source": "aggregator",
+      "sector": "Manufacturing"
+    },
+    {
+      "company": "Nucor Corp",
+      "symbol": "NUE",
+      "date": "2027-01-25",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": "time-not-supplied",
+      "yahoo_time_label": null,
+      "source": "aggregator",
+      "sector": "Manufacturing"
+    },
+    {
+      "company": "Steel Dynamics",
+      "symbol": "STLD",
+      "date": "2027-01-25",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": "time-not-supplied",
+      "yahoo_time_label": null,
+      "source": "aggregator",
+      "sector": "Manufacturing"
+    },
+    {
       "company": "UPS",
       "symbol": "UPS",
       "date": "2027-01-26",
@@ -25,18 +85,25 @@
       "sector": "Manufacturing"
     }
   ],
-  "count": 2,
+  "count": 8,
   "missingPublic": [
     "CDPQ",
     "CPPIB"
   ],
   "tickerCount": 570,
-  "generatedAt": "2026-12-01T05:27:47Z",
+  "generatedAt": "2026-12-02T00:51:25Z",
   "irCompanies": [
     "Southwest Airlines Co",
     "UPS"
   ],
-  "fallbackCompanies": [],
+  "fallbackCompanies": [
+    "Alexandria Real Estate Equities Inc",
+    "Baker Hughes",
+    "Brown & Brown",
+    "Nucor Corp",
+    "Steel Dynamics",
+    "W. R. Berkley Corp"
+  ],
   "week": {
     "id": "2027-01-25",
     "start_date": "2027-01-25",

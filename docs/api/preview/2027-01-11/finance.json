@@ -1,15 +1,6 @@
 {
   "records": [
     {
-      "company": "JPMorgan",
-      "symbol": "JPM",
-      "date": "2027-01-12",
-      "bmo_amc": "TBD",
-      "nasdaq_time_label": "time-not-supplied",
-      "yahoo_time_label": null,
-      "source": "aggregator"
-    },
-    {
       "company": "Citigroup",
       "symbol": "C",
       "date": "2027-01-13",
@@ -28,15 +19,13 @@
       "source": "aggregator"
     },
     {
-      "company": "Citigroup",
-      "symbol": "C",
+      "company": "JPMorgan",
+      "symbol": "JPM",
       "date": "2027-01-14",
-      "bmo_amc": "11:00 AM EST",
-      "nasdaq_time_label": null,
+      "bmo_amc": "TIME-PRE-MARKET",
+      "nasdaq_time_label": "time-pre-market",
       "yahoo_time_label": null,
-      "ir_time_label": "11:00 AM EST",
-      "ir_source_url": "https://www.citigroup.com/global/investors",
-      "source": "investor_relations"
+      "source": "aggregator"
     },
     {
       "company": "Bank of America",
@@ -93,16 +82,14 @@
       "source": "aggregator"
     }
   ],
-  "count": 10,
+  "count": 9,
   "missingPublic": [
     "CDPQ",
     "CPPIB"
   ],
   "tickerCount": 85,
-  "generatedAt": "2026-12-01T05:27:22Z",
-  "irCompanies": [
-    "Citigroup"
-  ],
+  "generatedAt": "2026-12-02T00:50:50Z",
+  "irCompanies": [],
   "fallbackCompanies": [
     "Bank of America",
     "Citigroup",
