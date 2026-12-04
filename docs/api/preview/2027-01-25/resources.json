@@ -35,18 +35,38 @@
       "nasdaq_time_label": "time-not-supplied",
       "yahoo_time_label": null,
       "source": "aggregator"
+    },
+    {
+      "company": "Freeport McMoRan",
+      "symbol": "FCX",
+      "date": "2027-01-28",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": "time-not-supplied",
+      "yahoo_time_label": null,
+      "source": "aggregator"
+    },
+    {
+      "company": "Valero Energy Corp",
+      "symbol": "VLO",
+      "date": "2027-01-28",
+      "bmo_amc": "TIME-PRE-MARKET",
+      "nasdaq_time_label": "time-pre-market",
+      "yahoo_time_label": null,
+      "source": "aggregator"
     }
   ],
-  "count": 4,
+  "count": 6,
   "missingPublic": [],
   "tickerCount": 98,
-  "generatedAt": "2026-12-04T03:51:56Z",
+  "generatedAt": "2026-12-04T14:19:29Z",
   "irCompanies": [],
   "fallbackCompanies": [
     "Baker Hughes",
+    "Freeport McMoRan",
     "GE Vernova",
     "NextEra Energy",
-    "PPG Industries"
+    "PPG Industries",
+    "Valero Energy Corp"
   ],
   "week": {
     "id": "2027-01-25",

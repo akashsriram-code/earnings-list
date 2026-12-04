@@ -1,15 +1,6 @@
 {
   "records": [
     {
-      "company": "Lennar Corp",
-      "symbol": "LEN",
-      "date": "2026-12-15",
-      "bmo_amc": "TBD",
-      "nasdaq_time_label": "time-not-supplied",
-      "yahoo_time_label": null,
-      "source": "aggregator"
-    },
-    {
       "company": "Nordson Corp",
       "symbol": "NDSN",
       "date": "2026-12-15",
@@ -22,8 +13,17 @@
       "company": "Jabil Inc",
       "symbol": "JBL",
       "date": "2026-12-16",
-      "bmo_amc": "TBD",
-      "nasdaq_time_label": "time-not-supplied",
+      "bmo_amc": "TIME-PRE-MARKET",
+      "nasdaq_time_label": "time-pre-market",
+      "yahoo_time_label": null,
+      "source": "aggregator"
+    },
+    {
+      "company": "Lennar Corp",
+      "symbol": "LEN",
+      "date": "2026-12-16",
+      "bmo_amc": "TIME-AFTER-HOURS",
+      "nasdaq_time_label": "time-after-hours",
       "yahoo_time_label": null,
       "source": "aggregator"
     },
@@ -51,7 +51,7 @@
   "count": 5,
   "missingPublic": [],
   "tickerCount": 115,
-  "generatedAt": "2026-12-04T03:50:49Z",
+  "generatedAt": "2026-12-04T14:18:21Z",
   "irCompanies": [
     "Lennar Corp"
   ],

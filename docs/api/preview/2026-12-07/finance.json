@@ -34,6 +34,17 @@
       "source": "investor_relations"
     },
     {
+      "company": "CIBC",
+      "symbol": "CM",
+      "date": "2026-12-09",
+      "bmo_amc": "8:00 AM ET",
+      "nasdaq_time_label": null,
+      "yahoo_time_label": null,
+      "ir_time_label": "8:00 am ET",
+      "ir_source_url": "https://www.cibc.com/en/about-cibc/investor-relations.html",
+      "source": "investor_relations"
+    },
+    {
       "company": "JPMorgan",
       "symbol": "JPM",
       "date": "2026-12-09",
@@ -42,17 +53,6 @@
       "yahoo_time_label": null,
       "ir_time_label": "10:00 AM ET",
       "ir_source_url": "https://www.jpmorganchase.com/ir",
-      "source": "investor_relations"
-    },
-    {
-      "company": "PNC Financial",
-      "symbol": "PNC",
-      "date": "2026-12-09",
-      "bmo_amc": "10:40 AM EST",
-      "nasdaq_time_label": null,
-      "yahoo_time_label": null,
-      "ir_time_label": "10:40 am EST",
-      "ir_source_url": "https://investor.pnc.com/",
       "source": "investor_relations"
     },
     {
@@ -73,13 +73,13 @@
     "CPPIB"
   ],
   "tickerCount": 85,
-  "generatedAt": "2026-12-04T03:50:39Z",
+  "generatedAt": "2026-12-04T14:18:10Z",
   "irCompanies": [
     "Bank of America",
+    "CIBC",
     "Citigroup",
     "Citizens Financial",
     "JPMorgan",
-    "PNC Financial",
     "Wells Fargo"
   ],
   "fallbackCompanies": [],

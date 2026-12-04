@@ -125,12 +125,30 @@
       "nasdaq_time_label": "time-not-supplied",
       "yahoo_time_label": null,
       "source": "aggregator"
+    },
+    {
+      "company": "Intel",
+      "symbol": "INTC",
+      "date": "2027-01-28",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": "time-not-supplied",
+      "yahoo_time_label": null,
+      "source": "aggregator"
+    },
+    {
+      "company": "Mobileye",
+      "symbol": "MBLY",
+      "date": "2027-01-28",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": "time-not-supplied",
+      "yahoo_time_label": null,
+      "source": "aggregator"
     }
   ],
-  "count": 14,
+  "count": 16,
   "missingPublic": [],
   "tickerCount": 142,
-  "generatedAt": "2026-12-04T03:51:57Z",
+  "generatedAt": "2026-12-04T14:19:29Z",
   "irCompanies": [],
   "fallbackCompanies": [
     "ADP",
@@ -139,9 +157,11 @@
     "Corning",
     "F5",
     "IBM",
+    "Intel",
     "Lam Research",
     "Meta",
     "Microsoft",
+    "Mobileye",
     "Roper Technologies",
     "Seagate",
     "ServiceNow",

@@ -201,6 +201,51 @@
       "source": "aggregator"
     },
     {
+      "company": "Alaska Air",
+      "symbol": "ALK",
+      "date": "2027-01-28",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": "time-not-supplied",
+      "yahoo_time_label": null,
+      "source": "aggregator"
+    },
+    {
+      "company": "CSX Corp",
+      "symbol": "CSX",
+      "date": "2027-01-28",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": "time-not-supplied",
+      "yahoo_time_label": null,
+      "source": "aggregator"
+    },
+    {
+      "company": "Dover Corp",
+      "symbol": "DOV",
+      "date": "2027-01-28",
+      "bmo_amc": "TIME-PRE-MARKET",
+      "nasdaq_time_label": "time-pre-market",
+      "yahoo_time_label": null,
+      "source": "aggregator"
+    },
+    {
+      "company": "GE Aerospace",
+      "symbol": "GE",
+      "date": "2027-01-28",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": "time-not-supplied",
+      "yahoo_time_label": null,
+      "source": "aggregator"
+    },
+    {
+      "company": "Pultegroup Inc",
+      "symbol": "PHM",
+      "date": "2027-01-28",
+      "bmo_amc": "TIME-PRE-MARKET",
+      "nasdaq_time_label": "time-pre-market",
+      "yahoo_time_label": null,
+      "source": "aggregator"
+    },
+    {
       "company": "Southwest Airlines Co",
       "symbol": "LUV",
       "date": "2027-01-28",
@@ -212,20 +257,24 @@
       "source": "investor_relations"
     }
   ],
-  "count": 23,
+  "count": 28,
   "missingPublic": [],
   "tickerCount": 115,
-  "generatedAt": "2026-12-04T03:51:58Z",
+  "generatedAt": "2026-12-04T14:19:31Z",
   "irCompanies": [
     "Southwest Airlines Co",
     "UPS"
   ],
   "fallbackCompanies": [
+    "Alaska Air",
     "Alexandria Real Estate Equities Inc",
     "American Airlines Group Inc",
     "Boeing",
     "Boston Properties",
     "CH Robinson Worldwide Inc",
+    "CSX Corp",
+    "Dover Corp",
+    "GE Aerospace",
     "General Dynamics Corp",
     "Honeywell Aerospace",
     "JetBlue",
@@ -235,6 +284,7 @@
     "Nucor Corp",
     "Otis Worldwide Corp",
     "Packaging Corp of America",
+    "Pultegroup Inc",
     "RTX",
     "Southwest Airlines Co",
     "Steel Dynamics",
