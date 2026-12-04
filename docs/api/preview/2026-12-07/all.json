@@ -1,18 +1,6 @@
 {
   "records": [
     {
-      "company": "Becton Dickinson and Co",
-      "symbol": "BDX",
-      "date": "2026-12-10",
-      "bmo_amc": "8:30 AM EST",
-      "nasdaq_time_label": null,
-      "yahoo_time_label": null,
-      "ir_time_label": "8:30 am EST",
-      "ir_source_url": "https://investors.bd.com/",
-      "source": "investor_relations",
-      "sector": "Pharma"
-    },
-    {
       "company": "SiriusXM",
       "symbol": "SIRI",
       "date": "2026-12-07",
@@ -137,18 +125,6 @@
       "sector": "TMT"
     },
     {
-      "company": "IBM",
-      "symbol": "IBM",
-      "date": "2026-12-10",
-      "bmo_amc": "TBD",
-      "nasdaq_time_label": null,
-      "yahoo_time_label": null,
-      "ir_time_label": null,
-      "ir_source_url": "https://www.ibm.com/investor",
-      "source": "investor_relations",
-      "sector": "TMT"
-    },
-    {
       "company": "Autozone Inc",
       "symbol": "AZO",
       "date": "2026-12-08",
@@ -259,15 +235,27 @@
       "ir_source_url": "https://www.wellsfargo.com/about/investor-relations/",
       "source": "investor_relations",
       "sector": "Finance"
+    },
+    {
+      "company": "Becton Dickinson and Co",
+      "symbol": "BDX",
+      "date": "2026-12-10",
+      "bmo_amc": "8:30 AM EST",
+      "nasdaq_time_label": null,
+      "yahoo_time_label": null,
+      "ir_time_label": "8:30 am EST",
+      "ir_source_url": "https://investors.bd.com/",
+      "source": "investor_relations",
+      "sector": "Pharma"
     }
   ],
-  "count": 23,
+  "count": 22,
   "missingPublic": [
     "CDPQ",
     "CPPIB"
   ],
   "tickerCount": 570,
-  "generatedAt": "2026-12-03T01:22:48Z",
+  "generatedAt": "2026-12-04T03:50:41Z",
   "irCompanies": [
     "AT&T",
     "Bank of America",
@@ -276,7 +264,6 @@
     "Citizens Financial",
     "Dell",
     "Fox Corp",
-    "IBM",
     "JPMorgan",
     "NYT",
     "PNC Financial",
