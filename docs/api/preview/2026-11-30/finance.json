@@ -44,29 +44,16 @@
       "nasdaq_time_label": "time-not-supplied",
       "yahoo_time_label": null,
       "source": "aggregator"
-    },
-    {
-      "company": "PNC Financial",
-      "symbol": "PNC",
-      "date": "2026-12-04",
-      "bmo_amc": "10:00 AM EST",
-      "nasdaq_time_label": null,
-      "yahoo_time_label": null,
-      "ir_time_label": "10:00 am EST",
-      "ir_source_url": "https://investor.pnc.com/",
-      "source": "investor_relations"
     }
   ],
-  "count": 6,
+  "count": 5,
   "missingPublic": [
     "CDPQ",
     "CPPIB"
   ],
   "tickerCount": 85,
-  "generatedAt": "2026-12-04T22:24:19Z",
-  "irCompanies": [
-    "PNC Financial"
-  ],
+  "generatedAt": "2026-12-05T05:06:07Z",
+  "irCompanies": [],
   "fallbackCompanies": [
     "Bank of Montreal",
     "CIBC",
