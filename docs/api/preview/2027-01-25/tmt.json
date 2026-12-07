@@ -143,17 +143,36 @@
       "nasdaq_time_label": "time-not-supplied",
       "yahoo_time_label": null,
       "source": "aggregator"
+    },
+    {
+      "company": "Charter Communications",
+      "symbol": "CHTR",
+      "date": "2027-01-29",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": "time-not-supplied",
+      "yahoo_time_label": null,
+      "source": "aggregator"
+    },
+    {
+      "company": "Verizon",
+      "symbol": "VZ",
+      "date": "2027-01-29",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": "time-not-supplied",
+      "yahoo_time_label": null,
+      "source": "aggregator"
     }
   ],
-  "count": 16,
+  "count": 18,
   "missingPublic": [],
   "tickerCount": 142,
-  "generatedAt": "2026-12-07T05:05:23Z",
+  "generatedAt": "2026-12-07T17:56:43Z",
   "irCompanies": [],
   "fallbackCompanies": [
     "ADP",
     "AT&T",
     "Amphenol",
+    "Charter Communications",
     "Corning",
     "F5",
     "IBM",
@@ -166,7 +185,8 @@
     "Seagate",
     "ServiceNow",
     "Tesla",
-    "Texas Instruments"
+    "Texas Instruments",
+    "Verizon"
   ],
   "week": {
     "id": "2027-01-25",

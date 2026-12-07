@@ -1,6 +1,15 @@
 {
   "records": [
     {
+      "company": "Conagra Brands",
+      "symbol": "CAG",
+      "date": "2027-01-06",
+      "bmo_amc": "TIME-PRE-MARKET",
+      "nasdaq_time_label": "time-pre-market",
+      "yahoo_time_label": null,
+      "source": "aggregator"
+    },
+    {
       "company": "Constellation Brands",
       "symbol": "STZ",
       "date": "2027-01-06",
@@ -10,12 +19,13 @@
       "source": "aggregator"
     }
   ],
-  "count": 1,
+  "count": 2,
   "missingPublic": [],
   "tickerCount": 75,
-  "generatedAt": "2026-12-07T05:04:48Z",
+  "generatedAt": "2026-12-07T17:56:05Z",
   "irCompanies": [],
   "fallbackCompanies": [
+    "Conagra Brands",
     "Constellation Brands"
   ],
   "week": {
