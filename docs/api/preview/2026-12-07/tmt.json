@@ -1,61 +1,6 @@
 {
   "records": [
     {
-      "company": "Dell",
-      "symbol": "DELL",
-      "date": "2026-12-07",
-      "bmo_amc": "TBD",
-      "nasdaq_time_label": null,
-      "yahoo_time_label": null,
-      "ir_time_label": null,
-      "ir_source_url": "https://investors.delltechnologies.com/",
-      "source": "investor_relations"
-    },
-    {
-      "company": "SiriusXM",
-      "symbol": "SIRI",
-      "date": "2026-12-07",
-      "bmo_amc": "11:00 AM PST",
-      "nasdaq_time_label": null,
-      "yahoo_time_label": null,
-      "ir_time_label": "11:00 am PST",
-      "ir_source_url": "https://investor.siriusxm.com/",
-      "source": "investor_relations"
-    },
-    {
-      "company": "T-Mobile US",
-      "symbol": "TMUS",
-      "date": "2026-12-07",
-      "bmo_amc": "12:45 PM EST",
-      "nasdaq_time_label": null,
-      "yahoo_time_label": null,
-      "ir_time_label": "12:45 PM EST",
-      "ir_source_url": "https://investor.t-mobile.com/",
-      "source": "investor_relations"
-    },
-    {
-      "company": "Take-Two Interactive",
-      "symbol": "TTWO",
-      "date": "2026-12-07",
-      "bmo_amc": "12:28 PM ET",
-      "nasdaq_time_label": null,
-      "yahoo_time_label": null,
-      "ir_time_label": "12:28 PM ET",
-      "ir_source_url": "https://www.take2games.com/ir",
-      "source": "investor_relations"
-    },
-    {
-      "company": "Verizon",
-      "symbol": "VZ",
-      "date": "2026-12-07",
-      "bmo_amc": "9:00 AM ET",
-      "nasdaq_time_label": null,
-      "yahoo_time_label": null,
-      "ir_time_label": "9:00 AM ET",
-      "ir_source_url": "https://www.verizon.com/about/investors",
-      "source": "investor_relations"
-    },
-    {
       "company": "AT&T",
       "symbol": "T",
       "date": "2026-12-08",
@@ -81,9 +26,9 @@
       "company": "GameStop",
       "symbol": "GME",
       "date": "2026-12-08",
-      "bmo_amc": "TBD",
+      "bmo_amc": "TNS",
       "nasdaq_time_label": "time-not-supplied",
-      "yahoo_time_label": null,
+      "yahoo_time_label": "TNS",
       "source": "aggregator"
     },
     {
@@ -101,9 +46,9 @@
       "company": "Synopsys",
       "symbol": "SNPS",
       "date": "2026-12-08",
-      "bmo_amc": "TIME-AFTER-HOURS",
+      "bmo_amc": "AMC",
       "nasdaq_time_label": "time-after-hours",
-      "yahoo_time_label": null,
+      "yahoo_time_label": "AMC",
       "source": "aggregator"
     },
     {
@@ -125,19 +70,14 @@
       "source": "aggregator"
     }
   ],
-  "count": 12,
+  "count": 7,
   "missingPublic": [],
   "tickerCount": 142,
-  "generatedAt": "2026-12-07T17:55:18Z",
+  "generatedAt": "2026-12-08T06:02:26Z",
   "irCompanies": [
     "AT&T",
-    "Dell",
     "Fox Corp",
-    "NYT",
-    "SiriusXM",
-    "T-Mobile US",
-    "Take-Two Interactive",
-    "Verizon"
+    "NYT"
   ],
   "fallbackCompanies": [
     "Adobe",
