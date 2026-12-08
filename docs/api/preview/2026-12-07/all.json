@@ -1,16 +1,6 @@
 {
   "records": [
     {
-      "company": "Autozone Inc",
-      "symbol": "AZO",
-      "date": "2026-12-08",
-      "bmo_amc": "BMO",
-      "nasdaq_time_label": "time-pre-market",
-      "yahoo_time_label": "BMO",
-      "source": "aggregator",
-      "sector": "Manufacturing"
-    },
-    {
       "company": "Lululemon Athletica",
       "symbol": "LULU",
       "date": "2026-12-08",
@@ -44,10 +34,10 @@
       "company": "AT&T",
       "symbol": "T",
       "date": "2026-12-08",
-      "bmo_amc": "08:15 AM\n                    ET",
+      "bmo_amc": "8:30 AM\n                    ET",
       "nasdaq_time_label": null,
       "yahoo_time_label": null,
-      "ir_time_label": "08:15 AM\n                    ET",
+      "ir_time_label": "8:30 AM\n                    ET",
       "ir_source_url": "https://investors.att.com/news-and-events/events-and-presentations",
       "source": "investor_relations",
       "sector": "TMT"
@@ -69,9 +59,33 @@
       "symbol": "GME",
       "date": "2026-12-08",
       "bmo_amc": "TNS",
-      "nasdaq_time_label": "time-not-supplied",
+      "nasdaq_time_label": "time-pre-market",
       "yahoo_time_label": "TNS",
       "source": "aggregator",
+      "sector": "TMT"
+    },
+    {
+      "company": "Intuit",
+      "symbol": "INTU",
+      "date": "2026-12-08",
+      "bmo_amc": "8:00 AM EST",
+      "nasdaq_time_label": null,
+      "yahoo_time_label": null,
+      "ir_time_label": "8:00 AM EST",
+      "ir_source_url": "https://investors.intuit.com/",
+      "source": "investor_relations",
+      "sector": "TMT"
+    },
+    {
+      "company": "Marvell",
+      "symbol": "MRVL",
+      "date": "2026-12-08",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": null,
+      "yahoo_time_label": null,
+      "ir_time_label": null,
+      "ir_source_url": "https://investor.marvell.com/",
+      "source": "investor_relations",
       "sector": "TMT"
     },
     {
@@ -87,6 +101,18 @@
       "sector": "TMT"
     },
     {
+      "company": "Paychex",
+      "symbol": "PAYX",
+      "date": "2026-12-08",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": null,
+      "yahoo_time_label": null,
+      "ir_time_label": null,
+      "ir_source_url": "https://investor.paychex.com/",
+      "source": "investor_relations",
+      "sector": "TMT"
+    },
+    {
       "company": "Synopsys",
       "symbol": "SNPS",
       "date": "2026-12-08",
@@ -94,6 +120,18 @@
       "nasdaq_time_label": "time-after-hours",
       "yahoo_time_label": "AMC",
       "source": "aggregator",
+      "sector": "TMT"
+    },
+    {
+      "company": "Take-Two Interactive",
+      "symbol": "TTWO",
+      "date": "2026-12-08",
+      "bmo_amc": "12:04 PM ET",
+      "nasdaq_time_label": null,
+      "yahoo_time_label": null,
+      "ir_time_label": "12:04 PM ET",
+      "ir_source_url": "https://www.take2games.com/ir",
+      "source": "investor_relations",
       "sector": "TMT"
     },
     {
@@ -149,6 +187,18 @@
       "yahoo_time_label": null,
       "ir_time_label": "9:20 am EST",
       "ir_source_url": "https://investor.citizensbank.com/about-us/investor-relations.aspx",
+      "source": "investor_relations",
+      "sector": "Finance"
+    },
+    {
+      "company": "Goldman Sachs",
+      "symbol": "GS",
+      "date": "2026-12-08",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": null,
+      "yahoo_time_label": null,
+      "ir_time_label": null,
+      "ir_source_url": "https://www.goldmansachs.com/investor-relations/",
       "source": "investor_relations",
       "sector": "Finance"
     },
@@ -211,15 +261,25 @@
       "ir_source_url": "https://www.wellsfargo.com/about/investor-relations/",
       "source": "investor_relations",
       "sector": "Finance"
+    },
+    {
+      "company": "Autozone Inc",
+      "symbol": "AZO",
+      "date": "2026-12-08",
+      "bmo_amc": "TAS",
+      "nasdaq_time_label": "time-pre-market",
+      "yahoo_time_label": "TAS",
+      "source": "aggregator",
+      "sector": "Manufacturing"
     }
   ],
-  "count": 19,
+  "count": 24,
   "missingPublic": [
     "CDPQ",
     "CPPIB"
   ],
   "tickerCount": 570,
-  "generatedAt": "2026-12-08T06:02:26Z",
+  "generatedAt": "2026-12-08T17:30:49Z",
   "irCompanies": [
     "AT&T",
     "Bank of America",
@@ -228,9 +288,14 @@
     "Citigroup",
     "Citizens Financial",
     "Fox Corp",
+    "Goldman Sachs",
+    "Intuit",
     "JPMorgan",
+    "Marvell",
     "NYT",
     "PNC Financial",
+    "Paychex",
+    "Take-Two Interactive",
     "Wells Fargo"
   ],
   "fallbackCompanies": [

@@ -1,6 +1,24 @@
 {
   "records": [
     {
+      "company": "Simon Property Group",
+      "symbol": "SPG",
+      "date": "2027-02-01",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": "time-not-supplied",
+      "yahoo_time_label": null,
+      "source": "aggregator"
+    },
+    {
+      "company": "Tyson Foods",
+      "symbol": "TSN",
+      "date": "2027-02-01",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": "time-not-supplied",
+      "yahoo_time_label": null,
+      "source": "aggregator"
+    },
+    {
       "company": "Estee Lauder",
       "symbol": "EL",
       "date": "2027-02-03",
@@ -12,14 +30,17 @@
       "source": "investor_relations"
     }
   ],
-  "count": 1,
+  "count": 3,
   "missingPublic": [],
   "tickerCount": 75,
-  "generatedAt": "2026-12-08T06:04:05Z",
+  "generatedAt": "2026-12-08T17:32:24Z",
   "irCompanies": [
     "Estee Lauder"
   ],
-  "fallbackCompanies": [],
+  "fallbackCompanies": [
+    "Simon Property Group",
+    "Tyson Foods"
+  ],
   "week": {
     "id": "2027-02-01",
     "start_date": "2027-02-01",
