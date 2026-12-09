@@ -1,26 +1,6 @@
 {
   "records": [
     {
-      "company": "Delta Air",
-      "symbol": "DAL",
-      "date": "2027-01-12",
-      "bmo_amc": "TBD",
-      "nasdaq_time_label": "time-not-supplied",
-      "yahoo_time_label": null,
-      "source": "aggregator",
-      "sector": "Manufacturing"
-    },
-    {
-      "company": "Citigroup",
-      "symbol": "C",
-      "date": "2027-01-13",
-      "bmo_amc": "TBD",
-      "nasdaq_time_label": "time-not-supplied",
-      "yahoo_time_label": null,
-      "source": "aggregator",
-      "sector": "Finance"
-    },
-    {
       "company": "Wells Fargo",
       "symbol": "WFC",
       "date": "2027-01-13",
@@ -35,7 +15,7 @@
       "symbol": "C",
       "date": "2027-01-14",
       "bmo_amc": "11:00 AM EST",
-      "nasdaq_time_label": null,
+      "nasdaq_time_label": "time-pre-market",
       "yahoo_time_label": null,
       "ir_time_label": "11:00 AM EST",
       "ir_source_url": "https://www.citigroup.com/global/investors",
@@ -76,10 +56,12 @@
       "company": "PNC Financial",
       "symbol": "PNC",
       "date": "2027-01-15",
-      "bmo_amc": "TIME-PRE-MARKET",
+      "bmo_amc": "10:00 AM EST",
       "nasdaq_time_label": "time-pre-market",
       "yahoo_time_label": null,
-      "source": "aggregator",
+      "ir_time_label": "10:00 am EST",
+      "ir_source_url": "https://investor.pnc.com/",
+      "source": "investor_relations",
       "sector": "Finance"
     },
     {
@@ -111,25 +93,34 @@
       "yahoo_time_label": null,
       "source": "aggregator",
       "sector": "Finance"
+    },
+    {
+      "company": "Delta Air",
+      "symbol": "DAL",
+      "date": "2027-01-12",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": "time-not-supplied",
+      "yahoo_time_label": null,
+      "source": "aggregator",
+      "sector": "Manufacturing"
     }
   ],
-  "count": 11,
+  "count": 10,
   "missingPublic": [
     "CDPQ",
     "CPPIB"
   ],
   "tickerCount": 570,
-  "generatedAt": "2026-12-09T03:10:21Z",
+  "generatedAt": "2026-12-09T16:04:10Z",
   "irCompanies": [
-    "Citigroup"
+    "Citigroup",
+    "PNC Financial"
   ],
   "fallbackCompanies": [
     "Bank of America",
-    "Citigroup",
     "Delta Air",
     "JPMorgan",
     "M&T Bank Corp",
-    "PNC Financial",
     "Regions Financial",
     "State Street Corp",
     "US Bancorp",

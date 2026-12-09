@@ -1,15 +1,6 @@
 {
   "records": [
     {
-      "company": "Citigroup",
-      "symbol": "C",
-      "date": "2027-01-13",
-      "bmo_amc": "TBD",
-      "nasdaq_time_label": "time-not-supplied",
-      "yahoo_time_label": null,
-      "source": "aggregator"
-    },
-    {
       "company": "Wells Fargo",
       "symbol": "WFC",
       "date": "2027-01-13",
@@ -23,7 +14,7 @@
       "symbol": "C",
       "date": "2027-01-14",
       "bmo_amc": "11:00 AM EST",
-      "nasdaq_time_label": null,
+      "nasdaq_time_label": "time-pre-market",
       "yahoo_time_label": null,
       "ir_time_label": "11:00 AM EST",
       "ir_source_url": "https://www.citigroup.com/global/investors",
@@ -60,10 +51,12 @@
       "company": "PNC Financial",
       "symbol": "PNC",
       "date": "2027-01-15",
-      "bmo_amc": "TIME-PRE-MARKET",
+      "bmo_amc": "10:00 AM EST",
       "nasdaq_time_label": "time-pre-market",
       "yahoo_time_label": null,
-      "source": "aggregator"
+      "ir_time_label": "10:00 am EST",
+      "ir_source_url": "https://investor.pnc.com/",
+      "source": "investor_relations"
     },
     {
       "company": "Regions Financial",
@@ -93,22 +86,21 @@
       "source": "aggregator"
     }
   ],
-  "count": 10,
+  "count": 9,
   "missingPublic": [
     "CDPQ",
     "CPPIB"
   ],
   "tickerCount": 85,
-  "generatedAt": "2026-12-09T03:10:21Z",
+  "generatedAt": "2026-12-09T16:04:09Z",
   "irCompanies": [
-    "Citigroup"
+    "Citigroup",
+    "PNC Financial"
   ],
   "fallbackCompanies": [
     "Bank of America",
-    "Citigroup",
     "JPMorgan",
     "M&T Bank Corp",
-    "PNC Financial",
     "Regions Financial",
     "State Street Corp",
     "US Bancorp",
