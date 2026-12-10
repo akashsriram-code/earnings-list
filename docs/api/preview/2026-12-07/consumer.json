@@ -13,39 +13,26 @@
       "company": "Campbell Soup Co",
       "symbol": "CPB",
       "date": "2026-12-09",
-      "bmo_amc": "TAS",
+      "bmo_amc": "TIME-PRE-MARKET",
       "nasdaq_time_label": "time-pre-market",
-      "yahoo_time_label": "TAS",
-      "source": "aggregator"
-    },
-    {
-      "company": "Norwegian Cruise Line",
-      "symbol": "NCLH",
-      "date": "2026-12-09",
-      "bmo_amc": "9:00 AM EST",
-      "nasdaq_time_label": null,
       "yahoo_time_label": null,
-      "ir_time_label": "9:00 AM EST",
-      "ir_source_url": "https://www.nclhltd.com/investors",
-      "source": "investor_relations"
+      "source": "aggregator"
     },
     {
       "company": "Costco Wholesale Corp",
       "symbol": "COST",
       "date": "2026-12-10",
-      "bmo_amc": "TIME-AFTER-HOURS",
+      "bmo_amc": "AMC",
       "nasdaq_time_label": "time-after-hours",
-      "yahoo_time_label": null,
+      "yahoo_time_label": "AMC",
       "source": "aggregator"
     }
   ],
-  "count": 4,
+  "count": 3,
   "missingPublic": [],
   "tickerCount": 75,
-  "generatedAt": "2026-12-09T16:03:09Z",
-  "irCompanies": [
-    "Norwegian Cruise Line"
-  ],
+  "generatedAt": "2026-12-10T07:22:21Z",
+  "irCompanies": [],
   "fallbackCompanies": [
     "Campbell Soup Co",
     "Costco Wholesale Corp",

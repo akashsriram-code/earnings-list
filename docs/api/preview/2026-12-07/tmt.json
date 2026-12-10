@@ -22,41 +22,19 @@
       "company": "Adobe",
       "symbol": "ADBE",
       "date": "2026-12-09",
-      "bmo_amc": "AMC",
+      "bmo_amc": "TIME-AFTER-HOURS",
       "nasdaq_time_label": "time-after-hours",
-      "yahoo_time_label": "AMC",
+      "yahoo_time_label": null,
       "source": "aggregator"
     },
     {
       "company": "Broadcom",
       "symbol": "AVGO",
       "date": "2026-12-09",
-      "bmo_amc": "AMC",
+      "bmo_amc": "TIME-AFTER-HOURS",
       "nasdaq_time_label": "time-after-hours",
-      "yahoo_time_label": "AMC",
+      "yahoo_time_label": null,
       "source": "aggregator"
-    },
-    {
-      "company": "Marvell",
-      "symbol": "MRVL",
-      "date": "2026-12-09",
-      "bmo_amc": "8:45 AM PST",
-      "nasdaq_time_label": null,
-      "yahoo_time_label": null,
-      "ir_time_label": "8:45 am PST",
-      "ir_source_url": "https://investor.marvell.com/",
-      "source": "investor_relations"
-    },
-    {
-      "company": "Take-Two Interactive",
-      "symbol": "TTWO",
-      "date": "2026-12-09",
-      "bmo_amc": "10:32 AM ET",
-      "nasdaq_time_label": null,
-      "yahoo_time_label": null,
-      "ir_time_label": "10:32 AM ET",
-      "ir_source_url": "https://www.take2games.com/ir",
-      "source": "investor_relations"
     },
     {
       "company": "Qnity",
@@ -70,14 +48,12 @@
       "source": "investor_relations"
     }
   ],
-  "count": 7,
+  "count": 5,
   "missingPublic": [],
   "tickerCount": 142,
-  "generatedAt": "2026-12-09T16:03:08Z",
+  "generatedAt": "2026-12-10T07:22:20Z",
   "irCompanies": [
-    "Marvell",
-    "Qnity",
-    "Take-Two Interactive"
+    "Qnity"
   ],
   "fallbackCompanies": [
     "Adobe",
