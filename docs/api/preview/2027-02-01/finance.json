@@ -44,21 +44,81 @@
       "nasdaq_time_label": "time-not-supplied",
       "yahoo_time_label": null,
       "source": "aggregator"
+    },
+    {
+      "company": "Allstate Corp",
+      "symbol": "ALL",
+      "date": "2027-02-03",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": "time-not-supplied",
+      "yahoo_time_label": null,
+      "source": "aggregator"
+    },
+    {
+      "company": "CME Group Inc",
+      "symbol": "CME",
+      "date": "2027-02-03",
+      "bmo_amc": "TIME-PRE-MARKET",
+      "nasdaq_time_label": "time-pre-market",
+      "yahoo_time_label": null,
+      "source": "aggregator"
+    },
+    {
+      "company": "Everest",
+      "symbol": "EG",
+      "date": "2027-02-03",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": "time-not-supplied",
+      "yahoo_time_label": null,
+      "source": "aggregator"
+    },
+    {
+      "company": "Globe Life",
+      "symbol": "GL",
+      "date": "2027-02-03",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": "time-not-supplied",
+      "yahoo_time_label": null,
+      "source": "aggregator"
+    },
+    {
+      "company": "MetLife",
+      "symbol": "MET",
+      "date": "2027-02-03",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": "time-not-supplied",
+      "yahoo_time_label": null,
+      "source": "aggregator"
+    },
+    {
+      "company": "T. Rowe Price Group",
+      "symbol": "TROW",
+      "date": "2027-02-03",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": "time-not-supplied",
+      "yahoo_time_label": null,
+      "source": "aggregator"
     }
   ],
-  "count": 5,
+  "count": 11,
   "missingPublic": [
     "CDPQ",
     "CPPIB"
   ],
   "tickerCount": 85,
-  "generatedAt": "2026-12-10T07:23:51Z",
+  "generatedAt": "2026-12-11T02:18:32Z",
   "irCompanies": [],
   "fallbackCompanies": [
+    "Allstate Corp",
+    "CME Group Inc",
     "Chubb",
+    "Everest",
+    "Globe Life",
     "Jack Henry and Associates",
+    "MetLife",
     "PayPal Holdings",
     "Prudential Financial",
+    "T. Rowe Price Group",
     "Willis Tower Watson"
   ],
   "week": {

@@ -13,20 +13,23 @@
       "company": "Constellation Brands",
       "symbol": "STZ",
       "date": "2027-01-06",
-      "bmo_amc": "TBD",
+      "bmo_amc": "4:30 PM EST",
       "nasdaq_time_label": "time-not-supplied",
       "yahoo_time_label": null,
-      "source": "aggregator"
+      "ir_time_label": "4:30 PM EST",
+      "ir_source_url": "https://ir.cbrands.com/",
+      "source": "investor_relations"
     }
   ],
   "count": 2,
   "missingPublic": [],
   "tickerCount": 75,
-  "generatedAt": "2026-12-10T07:23:06Z",
-  "irCompanies": [],
-  "fallbackCompanies": [
-    "Conagra Brands",
+  "generatedAt": "2026-12-11T02:17:45Z",
+  "irCompanies": [
     "Constellation Brands"
+  ],
+  "fallbackCompanies": [
+    "Conagra Brands"
   ],
   "week": {
     "id": "2027-01-04",
