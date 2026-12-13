@@ -4,10 +4,12 @@
       "company": "FactSet Research",
       "symbol": "FDS",
       "date": "2026-12-17",
-      "bmo_amc": "TIME-PRE-MARKET",
+      "bmo_amc": "9:00 AM EST",
       "nasdaq_time_label": "time-pre-market",
       "yahoo_time_label": null,
-      "source": "aggregator"
+      "ir_time_label": "9:00 AM EST",
+      "ir_source_url": "https://investor.factset.com/",
+      "source": "investor_relations"
     }
   ],
   "count": 1,
@@ -16,11 +18,11 @@
     "CPPIB"
   ],
   "tickerCount": 85,
-  "generatedAt": "2026-12-12T11:30:29Z",
-  "irCompanies": [],
-  "fallbackCompanies": [
+  "generatedAt": "2026-12-13T04:07:08Z",
+  "irCompanies": [
     "FactSet Research"
   ],
+  "fallbackCompanies": [],
   "week": {
     "id": "2026-12-14",
     "start_date": "2026-12-14",
