@@ -10,17 +10,6 @@
       "source": "aggregator"
     },
     {
-      "company": "Autozone Inc",
-      "symbol": "AZO",
-      "date": "2026-12-16",
-      "bmo_amc": "TBD",
-      "nasdaq_time_label": null,
-      "yahoo_time_label": null,
-      "ir_time_label": null,
-      "ir_source_url": "https://about.autozone.com/investor-overview",
-      "source": "investor_relations"
-    },
-    {
       "company": "Jabil Inc",
       "symbol": "JBL",
       "date": "2026-12-16",
@@ -37,17 +26,6 @@
       "nasdaq_time_label": "time-after-hours",
       "yahoo_time_label": null,
       "source": "aggregator"
-    },
-    {
-      "company": "Waste Management Inc",
-      "symbol": "WM",
-      "date": "2026-12-16",
-      "bmo_amc": "12:00 PM CST",
-      "nasdaq_time_label": null,
-      "yahoo_time_label": null,
-      "ir_time_label": "12:00 PM CST",
-      "ir_source_url": "https://investors.wm.com/",
-      "source": "investor_relations"
     },
     {
       "company": "Carmax Inc",
@@ -70,14 +48,12 @@
       "source": "investor_relations"
     }
   ],
-  "count": 7,
+  "count": 5,
   "missingPublic": [],
   "tickerCount": 115,
-  "generatedAt": "2026-12-13T04:07:02Z",
+  "generatedAt": "2026-12-13T21:13:16Z",
   "irCompanies": [
-    "Autozone Inc",
-    "Lennar Corp",
-    "Waste Management Inc"
+    "Lennar Corp"
   ],
   "fallbackCompanies": [
     "Carmax Inc",
