@@ -13,10 +13,12 @@
       "company": "DR Horton Inc",
       "symbol": "DHI",
       "date": "2027-01-19",
-      "bmo_amc": "TBD",
+      "bmo_amc": "8:30 AM ET",
       "nasdaq_time_label": "time-not-supplied",
       "yahoo_time_label": null,
-      "source": "aggregator"
+      "ir_time_label": "8:30 am ET",
+      "ir_source_url": "https://investor.drhorton.com/",
+      "source": "investor_relations"
     },
     {
       "company": "Fastenal Co",
@@ -69,13 +71,13 @@
   "count": 7,
   "missingPublic": [],
   "tickerCount": 115,
-  "generatedAt": "2026-12-14T09:59:35Z",
+  "generatedAt": "2026-12-15T09:13:17Z",
   "irCompanies": [
+    "DR Horton Inc",
     "Prologis Inc"
   ],
   "fallbackCompanies": [
     "3M Co",
-    "DR Horton Inc",
     "Fastenal Co",
     "J B Hunt Transport Services Inc",
     "TE Connectivity Ltd",
