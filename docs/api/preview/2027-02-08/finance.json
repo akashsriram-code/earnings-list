@@ -35,21 +35,51 @@
       "nasdaq_time_label": "time-not-supplied",
       "yahoo_time_label": null,
       "source": "aggregator"
+    },
+    {
+      "company": "Assurant Inc",
+      "symbol": "AIZ",
+      "date": "2027-02-09",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": "time-not-supplied",
+      "yahoo_time_label": null,
+      "source": "aggregator"
+    },
+    {
+      "company": "Robinhood",
+      "symbol": "HOOD",
+      "date": "2027-02-09",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": "time-not-supplied",
+      "yahoo_time_label": null,
+      "source": "aggregator"
+    },
+    {
+      "company": "S&P Global Inc",
+      "symbol": "SPGI",
+      "date": "2027-02-09",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": "time-not-supplied",
+      "yahoo_time_label": null,
+      "source": "aggregator"
     }
   ],
-  "count": 4,
+  "count": 7,
   "missingPublic": [
     "CDPQ",
     "CPPIB"
   ],
   "tickerCount": 85,
-  "generatedAt": "2026-12-16T05:31:06Z",
+  "generatedAt": "2026-12-16T16:36:16Z",
   "irCompanies": [],
   "fallbackCompanies": [
     "Apollo",
     "Arch Capital Group",
+    "Assurant Inc",
     "Cincinnati Financial",
-    "Principal Financial Group"
+    "Principal Financial Group",
+    "Robinhood",
+    "S&P Global Inc"
   ],
   "week": {
     "id": "2027-02-08",

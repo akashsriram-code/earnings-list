@@ -8,14 +8,57 @@
       "nasdaq_time_label": "time-not-supplied",
       "yahoo_time_label": null,
       "source": "aggregator"
+    },
+    {
+      "company": "Ford Motor Co",
+      "symbol": "F",
+      "date": "2027-02-09",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": "time-not-supplied",
+      "yahoo_time_label": null,
+      "source": "aggregator"
+    },
+    {
+      "company": "Harley Davidson",
+      "symbol": "HOG",
+      "date": "2027-02-09",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": "time-not-supplied",
+      "yahoo_time_label": null,
+      "source": "aggregator"
+    },
+    {
+      "company": "Marriott International Inc",
+      "symbol": "MAR",
+      "date": "2027-02-09",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": "time-not-supplied",
+      "yahoo_time_label": null,
+      "source": "aggregator"
+    },
+    {
+      "company": "Host Hotels & Resorts Inc",
+      "symbol": "HST",
+      "date": "2027-02-11",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": null,
+      "yahoo_time_label": null,
+      "ir_time_label": null,
+      "ir_source_url": "https://www.hosthotels.com/investor-relations/investor-overview",
+      "source": "investor_relations"
     }
   ],
-  "count": 1,
+  "count": 5,
   "missingPublic": [],
   "tickerCount": 115,
-  "generatedAt": "2026-12-16T05:31:05Z",
-  "irCompanies": [],
+  "generatedAt": "2026-12-16T16:36:17Z",
+  "irCompanies": [
+    "Host Hotels & Resorts Inc"
+  ],
   "fallbackCompanies": [
+    "Ford Motor Co",
+    "Harley Davidson",
+    "Marriott International Inc",
     "UDR INC"
   ],
   "week": {

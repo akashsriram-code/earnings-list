@@ -1,11 +1,53 @@
 {
-  "records": [],
-  "count": 0,
+  "records": [
+    {
+      "company": "DuPont",
+      "symbol": "DD",
+      "date": "2027-02-09",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": "time-not-supplied",
+      "yahoo_time_label": null,
+      "source": "aggregator"
+    },
+    {
+      "company": "Duke Energy",
+      "symbol": "DUK",
+      "date": "2027-02-09",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": "time-not-supplied",
+      "yahoo_time_label": null,
+      "source": "aggregator"
+    },
+    {
+      "company": "Ecolab",
+      "symbol": "ECL",
+      "date": "2027-02-09",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": "time-not-supplied",
+      "yahoo_time_label": null,
+      "source": "aggregator"
+    },
+    {
+      "company": "Williams Co",
+      "symbol": "WMB",
+      "date": "2027-02-09",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": "time-not-supplied",
+      "yahoo_time_label": null,
+      "source": "aggregator"
+    }
+  ],
+  "count": 4,
   "missingPublic": [],
   "tickerCount": 98,
-  "generatedAt": "2026-12-16T05:31:05Z",
+  "generatedAt": "2026-12-16T16:36:18Z",
   "irCompanies": [],
-  "fallbackCompanies": [],
+  "fallbackCompanies": [
+    "DuPont",
+    "Duke Energy",
+    "Ecolab",
+    "Williams Co"
+  ],
   "week": {
     "id": "2027-02-08",
     "start_date": "2027-02-08",
