@@ -1,52 +1,26 @@
 {
   "records": [
     {
-      "company": "Citizens Financial",
-      "symbol": "CFG",
-      "date": "2026-12-16",
-      "bmo_amc": "TBD",
-      "nasdaq_time_label": null,
-      "yahoo_time_label": null,
-      "ir_time_label": null,
-      "ir_source_url": "https://investor.citizensbank.com/about-us/investor-relations.aspx",
-      "source": "investor_relations"
-    },
-    {
-      "company": "Fiserv",
-      "symbol": "FI",
-      "date": "2026-12-16",
-      "bmo_amc": "TBD",
-      "nasdaq_time_label": null,
-      "yahoo_time_label": null,
-      "ir_time_label": null,
-      "ir_source_url": "https://investors.fiserv.com/",
-      "source": "investor_relations"
-    },
-    {
       "company": "FactSet Research",
       "symbol": "FDS",
       "date": "2026-12-17",
-      "bmo_amc": "9:00 AM EST",
+      "bmo_amc": "BMO",
       "nasdaq_time_label": "time-pre-market",
-      "yahoo_time_label": null,
-      "ir_time_label": "9:00 AM EST",
-      "ir_source_url": "https://investor.factset.com/",
-      "source": "investor_relations"
+      "yahoo_time_label": "BMO",
+      "source": "aggregator"
     }
   ],
-  "count": 3,
+  "count": 1,
   "missingPublic": [
     "CDPQ",
     "CPPIB"
   ],
   "tickerCount": 85,
-  "generatedAt": "2026-12-16T16:34:45Z",
-  "irCompanies": [
-    "Citizens Financial",
-    "FactSet Research",
-    "Fiserv"
+  "generatedAt": "2026-12-17T00:20:32Z",
+  "irCompanies": [],
+  "fallbackCompanies": [
+    "FactSet Research"
   ],
-  "fallbackCompanies": [],
   "week": {
     "id": "2026-12-14",
     "start_date": "2026-12-14",

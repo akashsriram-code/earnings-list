@@ -1,42 +1,31 @@
 {
   "records": [
     {
-      "company": "Sysco Corp",
-      "symbol": "SYY",
-      "date": "2026-12-16",
-      "bmo_amc": "TBD",
-      "nasdaq_time_label": null,
-      "yahoo_time_label": null,
-      "ir_time_label": null,
-      "ir_source_url": "https://investors.sysco.com/",
-      "source": "investor_relations"
-    },
-    {
       "company": "Cintas Corp",
       "symbol": "CTAS",
       "date": "2026-12-17",
-      "bmo_amc": "TIME-PRE-MARKET",
+      "bmo_amc": "BMO",
       "nasdaq_time_label": "time-pre-market",
-      "yahoo_time_label": null,
+      "yahoo_time_label": "BMO",
       "source": "aggregator"
     },
     {
       "company": "General Mills",
       "symbol": "GIS",
       "date": "2026-12-17",
-      "bmo_amc": "TIME-PRE-MARKET",
+      "bmo_amc": "BMO",
       "nasdaq_time_label": "time-pre-market",
-      "yahoo_time_label": null,
+      "yahoo_time_label": "BMO",
       "source": "aggregator"
     },
     {
       "company": "Nike Inc",
       "symbol": "NKE",
       "date": "2026-12-17",
-      "bmo_amc": "2:00 PM PST",
+      "bmo_amc": "2:00 P.M. PT",
       "nasdaq_time_label": "time-after-hours",
-      "yahoo_time_label": null,
-      "ir_time_label": "2:00 pm PST",
+      "yahoo_time_label": "AMC",
+      "ir_time_label": "2:00 p.m. PT",
       "ir_source_url": "https://investors.nike.com/",
       "source": "investor_relations"
     },
@@ -56,23 +45,20 @@
       "bmo_amc": "TIME-PRE-MARKET",
       "nasdaq_time_label": "time-pre-market",
       "yahoo_time_label": null,
-      "ir_time_label": null,
-      "ir_source_url": "https://investor.darden.com/",
-      "source": "investor_relations"
+      "source": "aggregator"
     }
   ],
-  "count": 6,
+  "count": 5,
   "missingPublic": [],
   "tickerCount": 75,
-  "generatedAt": "2026-12-16T16:34:44Z",
+  "generatedAt": "2026-12-17T00:20:35Z",
   "irCompanies": [
-    "Darden Restaurants",
-    "Nike Inc",
-    "Sysco Corp"
+    "Nike Inc"
   ],
   "fallbackCompanies": [
     "Carnival Corp",
     "Cintas Corp",
+    "Darden Restaurants",
     "General Mills"
   ],
   "week": {

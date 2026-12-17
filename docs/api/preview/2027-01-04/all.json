@@ -1,6 +1,16 @@
 {
   "records": [
     {
+      "company": "Applied Digital",
+      "symbol": "APLD",
+      "date": "2027-01-06",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": "time-not-supplied",
+      "yahoo_time_label": null,
+      "source": "aggregator",
+      "sector": "TMT"
+    },
+    {
       "company": "Conagra Brands",
       "symbol": "CAG",
       "date": "2027-01-06",
@@ -31,53 +41,17 @@
       "yahoo_time_label": null,
       "source": "aggregator",
       "sector": "Consumer"
-    },
-    {
-      "company": "Ralph Lauren Corp",
-      "symbol": "RL",
-      "date": "2027-01-08",
-      "bmo_amc": "TBD",
-      "nasdaq_time_label": null,
-      "yahoo_time_label": null,
-      "ir_time_label": null,
-      "ir_source_url": "https://investor.ralphlauren.com/",
-      "source": "investor_relations",
-      "sector": "Consumer"
-    },
-    {
-      "company": "Applied Digital",
-      "symbol": "APLD",
-      "date": "2027-01-06",
-      "bmo_amc": "TBD",
-      "nasdaq_time_label": "time-not-supplied",
-      "yahoo_time_label": null,
-      "source": "aggregator",
-      "sector": "TMT"
-    },
-    {
-      "company": "Tower Semiconductor",
-      "symbol": "TSEM",
-      "date": "2027-01-06",
-      "bmo_amc": "TBD",
-      "nasdaq_time_label": null,
-      "yahoo_time_label": null,
-      "ir_time_label": null,
-      "ir_source_url": "https://ir.towersemi.com/",
-      "source": "investor_relations",
-      "sector": "TMT"
     }
   ],
-  "count": 6,
+  "count": 4,
   "missingPublic": [
     "CDPQ",
     "CPPIB"
   ],
   "tickerCount": 570,
-  "generatedAt": "2026-12-16T16:35:20Z",
+  "generatedAt": "2026-12-17T00:23:01Z",
   "irCompanies": [
-    "Constellation Brands",
-    "Ralph Lauren Corp",
-    "Tower Semiconductor"
+    "Constellation Brands"
   ],
   "fallbackCompanies": [
     "Applied Digital",
