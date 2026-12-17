@@ -1,44 +1,86 @@
 {
   "records": [
     {
-      "company": "UDR INC",
-      "symbol": "UDR",
+      "company": "Kyndryl",
+      "symbol": "KD",
       "date": "2027-02-08",
       "bmo_amc": "TBD",
       "nasdaq_time_label": "time-not-supplied",
       "yahoo_time_label": null,
       "source": "aggregator",
-      "sector": "Manufacturing"
+      "sector": "TMT"
     },
     {
-      "company": "Ford Motor Co",
-      "symbol": "F",
+      "company": "Onsemi",
+      "symbol": "ON",
+      "date": "2027-02-08",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": "time-not-supplied",
+      "yahoo_time_label": null,
+      "source": "aggregator",
+      "sector": "TMT"
+    },
+    {
+      "company": "Datadog",
+      "symbol": "DDOG",
       "date": "2027-02-09",
       "bmo_amc": "TBD",
       "nasdaq_time_label": "time-not-supplied",
       "yahoo_time_label": null,
       "source": "aggregator",
-      "sector": "Manufacturing"
+      "sector": "TMT"
     },
     {
-      "company": "Harley Davidson",
-      "symbol": "HOG",
+      "company": "Freshworks",
+      "symbol": "FRSH",
       "date": "2027-02-09",
       "bmo_amc": "TBD",
       "nasdaq_time_label": "time-not-supplied",
       "yahoo_time_label": null,
       "source": "aggregator",
-      "sector": "Manufacturing"
+      "sector": "TMT"
     },
     {
-      "company": "Marriott International Inc",
-      "symbol": "MAR",
+      "company": "Lyft",
+      "symbol": "LYFT",
       "date": "2027-02-09",
       "bmo_amc": "TBD",
       "nasdaq_time_label": "time-not-supplied",
       "yahoo_time_label": null,
       "source": "aggregator",
-      "sector": "Manufacturing"
+      "sector": "TMT"
+    },
+    {
+      "company": "Spotify",
+      "symbol": "SPOT",
+      "date": "2027-02-09",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": "time-not-supplied",
+      "yahoo_time_label": null,
+      "source": "aggregator",
+      "sector": "TMT"
+    },
+    {
+      "company": "Trimble",
+      "symbol": "TRMB",
+      "date": "2027-02-09",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": "time-not-supplied",
+      "yahoo_time_label": null,
+      "source": "aggregator",
+      "sector": "TMT"
+    },
+    {
+      "company": "Zebra Technologies",
+      "symbol": "ZBRA",
+      "date": "2027-02-11",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": null,
+      "yahoo_time_label": null,
+      "ir_time_label": null,
+      "ir_source_url": "https://investors.zebra.com/overview/default.aspx",
+      "source": "investor_relations",
+      "sector": "TMT"
     },
     {
       "company": "DuPont",
@@ -151,86 +193,44 @@
       "sector": "Finance"
     },
     {
-      "company": "Kyndryl",
-      "symbol": "KD",
+      "company": "UDR INC",
+      "symbol": "UDR",
       "date": "2027-02-08",
       "bmo_amc": "TBD",
       "nasdaq_time_label": "time-not-supplied",
       "yahoo_time_label": null,
       "source": "aggregator",
-      "sector": "TMT"
+      "sector": "Manufacturing"
     },
     {
-      "company": "Onsemi",
-      "symbol": "ON",
-      "date": "2027-02-08",
-      "bmo_amc": "TBD",
-      "nasdaq_time_label": "time-not-supplied",
-      "yahoo_time_label": null,
-      "source": "aggregator",
-      "sector": "TMT"
-    },
-    {
-      "company": "Datadog",
-      "symbol": "DDOG",
+      "company": "Ford Motor Co",
+      "symbol": "F",
       "date": "2027-02-09",
       "bmo_amc": "TBD",
       "nasdaq_time_label": "time-not-supplied",
       "yahoo_time_label": null,
       "source": "aggregator",
-      "sector": "TMT"
+      "sector": "Manufacturing"
     },
     {
-      "company": "Freshworks",
-      "symbol": "FRSH",
+      "company": "Harley Davidson",
+      "symbol": "HOG",
       "date": "2027-02-09",
       "bmo_amc": "TBD",
       "nasdaq_time_label": "time-not-supplied",
       "yahoo_time_label": null,
       "source": "aggregator",
-      "sector": "TMT"
+      "sector": "Manufacturing"
     },
     {
-      "company": "Lyft",
-      "symbol": "LYFT",
+      "company": "Marriott International Inc",
+      "symbol": "MAR",
       "date": "2027-02-09",
       "bmo_amc": "TBD",
       "nasdaq_time_label": "time-not-supplied",
       "yahoo_time_label": null,
       "source": "aggregator",
-      "sector": "TMT"
-    },
-    {
-      "company": "Spotify",
-      "symbol": "SPOT",
-      "date": "2027-02-09",
-      "bmo_amc": "TBD",
-      "nasdaq_time_label": "time-not-supplied",
-      "yahoo_time_label": null,
-      "source": "aggregator",
-      "sector": "TMT"
-    },
-    {
-      "company": "Trimble",
-      "symbol": "TRMB",
-      "date": "2027-02-09",
-      "bmo_amc": "TBD",
-      "nasdaq_time_label": "time-not-supplied",
-      "yahoo_time_label": null,
-      "source": "aggregator",
-      "sector": "TMT"
-    },
-    {
-      "company": "Zebra Technologies",
-      "symbol": "ZBRA",
-      "date": "2027-02-11",
-      "bmo_amc": "TBD",
-      "nasdaq_time_label": null,
-      "yahoo_time_label": null,
-      "ir_time_label": null,
-      "ir_source_url": "https://investors.zebra.com/overview/default.aspx",
-      "source": "investor_relations",
-      "sector": "TMT"
+      "sector": "Manufacturing"
     },
     {
       "company": "Coca-Cola Co",
@@ -349,7 +349,7 @@
     "CPPIB"
   ],
   "tickerCount": 570,
-  "generatedAt": "2026-12-17T00:27:06Z",
+  "generatedAt": "2026-12-17T04:32:24Z",
   "irCompanies": [
     "Zebra Technologies"
   ],

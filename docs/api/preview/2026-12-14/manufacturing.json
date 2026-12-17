@@ -35,13 +35,26 @@
       "nasdaq_time_label": "time-pre-market",
       "yahoo_time_label": "BMO",
       "source": "aggregator"
+    },
+    {
+      "company": "Lennar Corp",
+      "symbol": "LEN",
+      "date": "2026-12-17",
+      "bmo_amc": "11:00 AM ET",
+      "nasdaq_time_label": null,
+      "yahoo_time_label": null,
+      "ir_time_label": "11:00 AM ET",
+      "ir_source_url": "https://investors.lennar.com/",
+      "source": "investor_relations"
     }
   ],
-  "count": 4,
+  "count": 5,
   "missingPublic": [],
   "tickerCount": 115,
-  "generatedAt": "2026-12-17T00:20:31Z",
-  "irCompanies": [],
+  "generatedAt": "2026-12-17T04:25:49Z",
+  "irCompanies": [
+    "Lennar Corp"
+  ],
   "fallbackCompanies": [
     "Carmax Inc",
     "Jabil Inc",
