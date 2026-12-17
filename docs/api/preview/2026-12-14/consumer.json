@@ -1,66 +1,25 @@
 {
   "records": [
     {
-      "company": "Cintas Corp",
-      "symbol": "CTAS",
-      "date": "2026-12-17",
-      "bmo_amc": "BMO",
-      "nasdaq_time_label": "time-pre-market",
-      "yahoo_time_label": "BMO",
-      "source": "aggregator"
-    },
-    {
-      "company": "General Mills",
-      "symbol": "GIS",
-      "date": "2026-12-17",
-      "bmo_amc": "BMO",
-      "nasdaq_time_label": "time-pre-market",
-      "yahoo_time_label": "BMO",
-      "source": "aggregator"
-    },
-    {
       "company": "Nike Inc",
       "symbol": "NKE",
       "date": "2026-12-17",
       "bmo_amc": "2:00 P.M. PT",
-      "nasdaq_time_label": "time-after-hours",
-      "yahoo_time_label": "AMC",
+      "nasdaq_time_label": null,
+      "yahoo_time_label": null,
       "ir_time_label": "2:00 p.m. PT",
       "ir_source_url": "https://investors.nike.com/",
       "source": "investor_relations"
-    },
-    {
-      "company": "Carnival Corp",
-      "symbol": "CCL",
-      "date": "2026-12-18",
-      "bmo_amc": "TIME-PRE-MARKET",
-      "nasdaq_time_label": "time-pre-market",
-      "yahoo_time_label": null,
-      "source": "aggregator"
-    },
-    {
-      "company": "Darden Restaurants",
-      "symbol": "DRI",
-      "date": "2026-12-18",
-      "bmo_amc": "TIME-PRE-MARKET",
-      "nasdaq_time_label": "time-pre-market",
-      "yahoo_time_label": null,
-      "source": "aggregator"
     }
   ],
-  "count": 5,
+  "count": 1,
   "missingPublic": [],
   "tickerCount": 75,
-  "generatedAt": "2026-12-17T12:42:49Z",
+  "generatedAt": "2026-12-17T19:09:58Z",
   "irCompanies": [
     "Nike Inc"
   ],
-  "fallbackCompanies": [
-    "Carnival Corp",
-    "Cintas Corp",
-    "Darden Restaurants",
-    "General Mills"
-  ],
+  "fallbackCompanies": [],
   "week": {
     "id": "2026-12-14",
     "start_date": "2026-12-14",

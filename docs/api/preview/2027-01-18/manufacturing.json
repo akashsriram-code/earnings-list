@@ -1,88 +1,37 @@
 {
   "records": [
     {
-      "company": "3M Co",
-      "symbol": "MMM",
-      "date": "2027-01-19",
-      "bmo_amc": "TBD",
-      "nasdaq_time_label": "time-not-supplied",
-      "yahoo_time_label": null,
-      "source": "aggregator"
-    },
-    {
       "company": "DR Horton Inc",
       "symbol": "DHI",
       "date": "2027-01-19",
       "bmo_amc": "8:30 AM ET",
-      "nasdaq_time_label": "time-pre-market",
+      "nasdaq_time_label": null,
       "yahoo_time_label": null,
       "ir_time_label": "8:30 am ET",
       "ir_source_url": "https://investor.drhorton.com/",
       "source": "investor_relations"
     },
     {
-      "company": "Fastenal Co",
-      "symbol": "FAST",
-      "date": "2027-01-19",
-      "bmo_amc": "TIME-PRE-MARKET",
-      "nasdaq_time_label": "time-pre-market",
-      "yahoo_time_label": null,
-      "source": "aggregator"
-    },
-    {
-      "company": "TE Connectivity Ltd",
-      "symbol": "TEL",
-      "date": "2027-01-20",
-      "bmo_amc": "TBD",
-      "nasdaq_time_label": "time-not-supplied",
-      "yahoo_time_label": null,
-      "source": "aggregator"
-    },
-    {
-      "company": "Teledyne Technologies Inc",
-      "symbol": "TDY",
-      "date": "2027-01-20",
-      "bmo_amc": "TBD",
-      "nasdaq_time_label": "time-not-supplied",
-      "yahoo_time_label": null,
-      "source": "aggregator"
-    },
-    {
-      "company": "J B Hunt Transport Services Inc",
-      "symbol": "JBHT",
-      "date": "2027-01-21",
-      "bmo_amc": "TBD",
-      "nasdaq_time_label": "time-not-supplied",
-      "yahoo_time_label": null,
-      "source": "aggregator"
-    },
-    {
       "company": "Prologis Inc",
       "symbol": "PLD",
       "date": "2027-01-21",
       "bmo_amc": "9:00 AM PST",
-      "nasdaq_time_label": "time-pre-market",
+      "nasdaq_time_label": null,
       "yahoo_time_label": null,
       "ir_time_label": "9:00 am PST",
       "ir_source_url": "https://ir.prologis.com/",
       "source": "investor_relations"
     }
   ],
-  "count": 7,
+  "count": 2,
   "missingPublic": [],
   "tickerCount": 115,
-  "generatedAt": "2026-12-17T12:46:58Z",
+  "generatedAt": "2026-12-17T19:18:38Z",
   "irCompanies": [
     "DR Horton Inc",
     "Prologis Inc"
   ],
-  "fallbackCompanies": [
-    "3M Co",
-    "Fastenal Co",
-    "J B Hunt Transport Services Inc",
-    "TE Connectivity Ltd",
-    "Teledyne Technologies Inc"
-  ],
+  "fallbackCompanies": [],
   "week": {
     "id": "2027-01-18",
     "start_date": "2027-01-18",

@@ -1,56 +1,37 @@
 {
   "records": [
     {
-      "company": "Oracle",
-      "symbol": "ORCL",
-      "date": "2026-12-14",
-      "bmo_amc": "TBD",
-      "nasdaq_time_label": "time-not-supplied",
-      "yahoo_time_label": null,
-      "source": "aggregator"
-    },
-    {
-      "company": "Accenture",
-      "symbol": "ACN",
-      "date": "2026-12-17",
-      "bmo_amc": "BMO",
-      "nasdaq_time_label": "time-pre-market",
-      "yahoo_time_label": "BMO",
-      "source": "aggregator"
-    },
-    {
       "company": "BlackBerry",
       "symbol": "BB",
       "date": "2026-12-17",
       "bmo_amc": "5:30 PM ET",
-      "nasdaq_time_label": "time-after-hours",
-      "yahoo_time_label": "AMC",
+      "nasdaq_time_label": null,
+      "yahoo_time_label": null,
       "ir_time_label": "5:30 PM ET",
       "ir_source_url": "https://investors.blackberry.com/",
       "source": "investor_relations"
     },
     {
-      "company": "Micron",
-      "symbol": "MU",
+      "company": "Take-Two Interactive",
+      "symbol": "TTWO",
       "date": "2026-12-17",
-      "bmo_amc": "AMC",
-      "nasdaq_time_label": "time-after-hours",
-      "yahoo_time_label": "AMC",
-      "source": "aggregator"
+      "bmo_amc": "12:21 PM ET",
+      "nasdaq_time_label": null,
+      "yahoo_time_label": null,
+      "ir_time_label": "12:21 PM ET",
+      "ir_source_url": "https://www.take2games.com/ir",
+      "source": "investor_relations"
     }
   ],
-  "count": 4,
+  "count": 2,
   "missingPublic": [],
   "tickerCount": 142,
-  "generatedAt": "2026-12-17T12:42:52Z",
+  "generatedAt": "2026-12-17T19:09:57Z",
   "irCompanies": [
-    "BlackBerry"
+    "BlackBerry",
+    "Take-Two Interactive"
   ],
-  "fallbackCompanies": [
-    "Accenture",
-    "Micron",
-    "Oracle"
-  ],
+  "fallbackCompanies": [],
   "week": {
     "id": "2026-12-14",
     "start_date": "2026-12-14",
