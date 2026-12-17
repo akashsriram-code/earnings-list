@@ -1,6 +1,28 @@
 {
   "records": [
     {
+      "company": "AT&T",
+      "symbol": "T",
+      "date": "2027-01-11",
+      "bmo_amc": "09:30 AM\n                    ET",
+      "nasdaq_time_label": null,
+      "yahoo_time_label": null,
+      "ir_time_label": "09:30 AM\n                    ET",
+      "ir_source_url": "https://investors.att.com/news-and-events/events-and-presentations",
+      "source": "investor_relations",
+      "sector": "TMT"
+    },
+    {
+      "company": "Delta Air",
+      "symbol": "DAL",
+      "date": "2027-01-12",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": "time-not-supplied",
+      "yahoo_time_label": null,
+      "source": "aggregator",
+      "sector": "Manufacturing"
+    },
+    {
       "company": "Citigroup",
       "symbol": "C",
       "date": "2027-01-14",
@@ -53,7 +75,7 @@
       "symbol": "CFG",
       "date": "2027-01-15",
       "bmo_amc": "9:20 AM EST",
-      "nasdaq_time_label": null,
+      "nasdaq_time_label": "time-pre-market",
       "yahoo_time_label": null,
       "ir_time_label": "9:20 am EST",
       "ir_source_url": "https://investor.citizensbank.com/about-us/investor-relations.aspx",
@@ -96,8 +118,8 @@
       "company": "State Street Corp",
       "symbol": "STT",
       "date": "2027-01-15",
-      "bmo_amc": "TBD",
-      "nasdaq_time_label": "time-not-supplied",
+      "bmo_amc": "TIME-PRE-MARKET",
+      "nasdaq_time_label": "time-pre-market",
       "yahoo_time_label": null,
       "source": "aggregator",
       "sector": "Finance"
@@ -111,28 +133,6 @@
       "yahoo_time_label": null,
       "source": "aggregator",
       "sector": "Finance"
-    },
-    {
-      "company": "AT&T",
-      "symbol": "T",
-      "date": "2027-01-11",
-      "bmo_amc": "09:30 AM\n                    ET",
-      "nasdaq_time_label": null,
-      "yahoo_time_label": null,
-      "ir_time_label": "09:30 AM\n                    ET",
-      "ir_source_url": "https://investors.att.com/news-and-events/events-and-presentations",
-      "source": "investor_relations",
-      "sector": "TMT"
-    },
-    {
-      "company": "Delta Air",
-      "symbol": "DAL",
-      "date": "2027-01-12",
-      "bmo_amc": "TBD",
-      "nasdaq_time_label": "time-not-supplied",
-      "yahoo_time_label": null,
-      "source": "aggregator",
-      "sector": "Manufacturing"
     }
   ],
   "count": 12,
@@ -141,7 +141,7 @@
     "CPPIB"
   ],
   "tickerCount": 570,
-  "generatedAt": "2026-12-17T04:29:10Z",
+  "generatedAt": "2026-12-17T12:46:11Z",
   "irCompanies": [
     "AT&T",
     "Bank of America",
