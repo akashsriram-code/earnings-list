@@ -1,13 +1,41 @@
 {
-  "records": [],
-  "count": 0,
+  "records": [
+    {
+      "company": "Take-Two Interactive",
+      "symbol": "TTWO",
+      "date": "2026-12-18",
+      "bmo_amc": "10:18 AM ET",
+      "nasdaq_time_label": null,
+      "yahoo_time_label": null,
+      "ir_time_label": "10:18 AM ET",
+      "ir_source_url": "https://www.take2games.com/ir",
+      "source": "investor_relations",
+      "sector": "TMT"
+    },
+    {
+      "company": "Norwegian Cruise Line",
+      "symbol": "NCLH",
+      "date": "2026-12-18",
+      "bmo_amc": "9:59 AM EST",
+      "nasdaq_time_label": null,
+      "yahoo_time_label": null,
+      "ir_time_label": "9:59 AM EST",
+      "ir_source_url": "https://www.nclhltd.com/investors",
+      "source": "investor_relations",
+      "sector": "Consumer"
+    }
+  ],
+  "count": 2,
   "missingPublic": [
     "CDPQ",
     "CPPIB"
   ],
   "tickerCount": 570,
-  "generatedAt": "2026-12-18T10:28:47Z",
-  "irCompanies": [],
+  "generatedAt": "2026-12-18T17:05:04Z",
+  "irCompanies": [
+    "Norwegian Cruise Line",
+    "Take-Two Interactive"
+  ],
   "fallbackCompanies": [],
   "week": {
     "id": "2026-12-14",
