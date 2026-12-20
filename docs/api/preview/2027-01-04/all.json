@@ -11,17 +11,43 @@
       "ir_source_url": "https://ir.cbrands.com/",
       "source": "investor_relations",
       "sector": "Consumer"
+    },
+    {
+      "company": "Ralph Lauren Corp",
+      "symbol": "RL",
+      "date": "2027-01-08",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": null,
+      "yahoo_time_label": null,
+      "ir_time_label": null,
+      "ir_source_url": "https://investor.ralphlauren.com/",
+      "source": "investor_relations",
+      "sector": "Consumer"
+    },
+    {
+      "company": "Tower Semiconductor",
+      "symbol": "TSEM",
+      "date": "2027-01-06",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": null,
+      "yahoo_time_label": null,
+      "ir_time_label": null,
+      "ir_source_url": "https://ir.towersemi.com/",
+      "source": "investor_relations",
+      "sector": "TMT"
     }
   ],
-  "count": 1,
+  "count": 3,
   "missingPublic": [
     "CDPQ",
     "CPPIB"
   ],
   "tickerCount": 570,
-  "generatedAt": "2026-12-20T16:30:11Z",
+  "generatedAt": "2026-12-20T20:30:49Z",
   "irCompanies": [
-    "Constellation Brands"
+    "Constellation Brands",
+    "Ralph Lauren Corp",
+    "Tower Semiconductor"
   ],
   "fallbackCompanies": [],
   "week": {
