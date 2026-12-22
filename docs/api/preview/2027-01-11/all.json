@@ -1,18 +1,6 @@
 {
   "records": [
     {
-      "company": "AT&T",
-      "symbol": "T",
-      "date": "2027-01-11",
-      "bmo_amc": "09:30 AM\n                    ET",
-      "nasdaq_time_label": null,
-      "yahoo_time_label": null,
-      "ir_time_label": "09:30 AM\n                    ET",
-      "ir_source_url": "https://investors.att.com/news-and-events/events-and-presentations",
-      "source": "investor_relations",
-      "sector": "TMT"
-    },
-    {
       "company": "Citigroup",
       "symbol": "C",
       "date": "2027-01-14",
@@ -83,22 +71,73 @@
       "ir_source_url": "https://investor.pnc.com/",
       "source": "investor_relations",
       "sector": "Finance"
+    },
+    {
+      "company": "Vertex Pharmaceuticals Inc",
+      "symbol": "VRTX",
+      "date": "2027-01-11",
+      "bmo_amc": "8:15 AM PST",
+      "nasdaq_time_label": null,
+      "yahoo_time_label": null,
+      "ir_time_label": "8:15 AM PST",
+      "ir_source_url": "https://investors.vrtx.com/",
+      "source": "investor_relations",
+      "sector": "Pharma"
+    },
+    {
+      "company": "Viatris",
+      "symbol": "VTRS",
+      "date": "2027-01-12",
+      "bmo_amc": "6:00 PM EST",
+      "nasdaq_time_label": null,
+      "yahoo_time_label": null,
+      "ir_time_label": "6:00 PM EST",
+      "ir_source_url": "https://investor.viatris.com/",
+      "source": "investor_relations",
+      "sector": "Pharma"
+    },
+    {
+      "company": "Intuitive Surgical Inc",
+      "symbol": "ISRG",
+      "date": "2027-01-13",
+      "bmo_amc": "9:00 AM PST",
+      "nasdaq_time_label": null,
+      "yahoo_time_label": null,
+      "ir_time_label": "9:00 AM PST",
+      "ir_source_url": "https://isrg.intuitive.com/",
+      "source": "investor_relations",
+      "sector": "Pharma"
+    },
+    {
+      "company": "AT&T",
+      "symbol": "T",
+      "date": "2027-01-11",
+      "bmo_amc": "09:30 AM\n                    ET",
+      "nasdaq_time_label": null,
+      "yahoo_time_label": null,
+      "ir_time_label": "09:30 AM\n                    ET",
+      "ir_source_url": "https://investors.att.com/news-and-events/events-and-presentations",
+      "source": "investor_relations",
+      "sector": "TMT"
     }
   ],
-  "count": 7,
+  "count": 10,
   "missingPublic": [
     "CDPQ",
     "CPPIB"
   ],
   "tickerCount": 570,
-  "generatedAt": "2026-12-21T23:52:40Z",
+  "generatedAt": "2026-12-22T06:12:53Z",
   "irCompanies": [
     "AT&T",
     "Bank of America",
     "Citigroup",
     "Citizens Financial",
+    "Intuitive Surgical Inc",
     "JPMorgan",
     "PNC Financial",
+    "Vertex Pharmaceuticals Inc",
+    "Viatris",
     "Wells Fargo"
   ],
   "fallbackCompanies": [],
