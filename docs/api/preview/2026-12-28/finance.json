@@ -1,13 +1,27 @@
 {
-  "records": [],
-  "count": 0,
+  "records": [
+    {
+      "company": "Robinhood",
+      "symbol": "HOOD",
+      "date": "2026-12-30",
+      "bmo_amc": "4:05 PM EST",
+      "nasdaq_time_label": null,
+      "yahoo_time_label": null,
+      "ir_time_label": "4:05 PM EST",
+      "ir_source_url": "https://investors.robinhood.com/",
+      "source": "investor_relations"
+    }
+  ],
+  "count": 1,
   "missingPublic": [
     "CDPQ",
     "CPPIB"
   ],
   "tickerCount": 85,
-  "generatedAt": "2026-12-24T19:32:23Z",
-  "irCompanies": [],
+  "generatedAt": "2026-12-25T00:01:00Z",
+  "irCompanies": [
+    "Robinhood"
+  ],
   "fallbackCompanies": [],
   "week": {
     "id": "2026-12-28",
