@@ -1,6 +1,18 @@
 {
   "records": [
     {
+      "company": "AT&T",
+      "symbol": "T",
+      "date": "2027-01-11",
+      "bmo_amc": "09:30 AM\n                    ET",
+      "nasdaq_time_label": null,
+      "yahoo_time_label": null,
+      "ir_time_label": "09:30 AM\n                    ET",
+      "ir_source_url": "https://investors.att.com/news-and-events/events-and-presentations",
+      "source": "investor_relations",
+      "sector": "TMT"
+    },
+    {
       "company": "Citigroup",
       "symbol": "C",
       "date": "2027-01-14",
@@ -71,18 +83,6 @@
       "ir_source_url": "https://investor.pnc.com/",
       "source": "investor_relations",
       "sector": "Finance"
-    },
-    {
-      "company": "AT&T",
-      "symbol": "T",
-      "date": "2027-01-11",
-      "bmo_amc": "09:30 AM\n                    ET",
-      "nasdaq_time_label": null,
-      "yahoo_time_label": null,
-      "ir_time_label": "09:30 AM\n                    ET",
-      "ir_source_url": "https://investors.att.com/news-and-events/events-and-presentations",
-      "source": "investor_relations",
-      "sector": "TMT"
     }
   ],
   "count": 7,
@@ -91,7 +91,7 @@
     "CPPIB"
   ],
   "tickerCount": 570,
-  "generatedAt": "2026-12-25T14:21:20Z",
+  "generatedAt": "2026-12-25T21:54:03Z",
   "irCompanies": [
     "AT&T",
     "Bank of America",
