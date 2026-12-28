@@ -1,16 +1,16 @@
 {
   "records": [
     {
-      "company": "T-Mobile US",
-      "symbol": "TMUS",
-      "date": "2027-01-28",
-      "bmo_amc": "4:30 PM EST",
+      "company": "Northrop Grumman Corp",
+      "symbol": "NOC",
+      "date": "2027-01-26",
+      "bmo_amc": "9:30 AM EST",
       "nasdaq_time_label": null,
       "yahoo_time_label": null,
-      "ir_time_label": "4:30 PM EST",
-      "ir_source_url": "https://investor.t-mobile.com/",
+      "ir_time_label": "9:30 AM EST",
+      "ir_source_url": "https://investor.northropgrumman.com/",
       "source": "investor_relations",
-      "sector": "TMT"
+      "sector": "Manufacturing"
     },
     {
       "company": "UPS",
@@ -37,6 +37,18 @@
       "sector": "Manufacturing"
     },
     {
+      "company": "T-Mobile US",
+      "symbol": "TMUS",
+      "date": "2027-01-28",
+      "bmo_amc": "4:30 PM EST",
+      "nasdaq_time_label": null,
+      "yahoo_time_label": null,
+      "ir_time_label": "4:30 PM EST",
+      "ir_source_url": "https://investor.t-mobile.com/",
+      "source": "investor_relations",
+      "sector": "TMT"
+    },
+    {
       "company": "Becton Dickinson and Co",
       "symbol": "BDX",
       "date": "2027-01-26",
@@ -47,17 +59,44 @@
       "ir_source_url": "https://investors.bd.com/",
       "source": "investor_relations",
       "sector": "Pharma"
+    },
+    {
+      "company": "Regeneron Pharmaceuticals",
+      "symbol": "REGN",
+      "date": "2027-01-29",
+      "bmo_amc": "8:30 AM EST",
+      "nasdaq_time_label": null,
+      "yahoo_time_label": null,
+      "ir_time_label": "8:30 AM EST",
+      "ir_source_url": "https://investor.regeneron.com/events-and-presentations/events-and-recent",
+      "source": "investor_relations",
+      "sector": "Pharma"
+    },
+    {
+      "company": "MSCI Inc",
+      "symbol": "MSCI",
+      "date": "2027-01-26",
+      "bmo_amc": "11:00 AM EST",
+      "nasdaq_time_label": null,
+      "yahoo_time_label": null,
+      "ir_time_label": "11:00 AM EST",
+      "ir_source_url": "https://ir.msci.com/",
+      "source": "investor_relations",
+      "sector": "Finance"
     }
   ],
-  "count": 4,
+  "count": 7,
   "missingPublic": [
     "CDPQ",
     "CPPIB"
   ],
   "tickerCount": 570,
-  "generatedAt": "2026-12-27T20:55:35Z",
+  "generatedAt": "2026-12-28T02:00:36Z",
   "irCompanies": [
     "Becton Dickinson and Co",
+    "MSCI Inc",
+    "Northrop Grumman Corp",
+    "Regeneron Pharmaceuticals",
     "Southwest Airlines Co",
     "T-Mobile US",
     "UPS"
