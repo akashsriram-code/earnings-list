@@ -13,30 +13,6 @@
       "sector": "Consumer"
     },
     {
-      "company": "Ralph Lauren Corp",
-      "symbol": "RL",
-      "date": "2027-01-08",
-      "bmo_amc": "TBD",
-      "nasdaq_time_label": null,
-      "yahoo_time_label": null,
-      "ir_time_label": null,
-      "ir_source_url": "https://investor.ralphlauren.com/",
-      "source": "investor_relations",
-      "sector": "Consumer"
-    },
-    {
-      "company": "Expand Energy",
-      "symbol": "EXE",
-      "date": "2027-01-06",
-      "bmo_amc": "3:40 PM TO",
-      "nasdaq_time_label": null,
-      "yahoo_time_label": null,
-      "ir_time_label": "3:40 PM to",
-      "ir_source_url": "https://investors.expandenergy.com/",
-      "source": "investor_relations",
-      "sector": "Resources"
-    },
-    {
       "company": "Marvell",
       "symbol": "MRVL",
       "date": "2027-01-06",
@@ -45,18 +21,6 @@
       "yahoo_time_label": null,
       "ir_time_label": "9:00 am PST",
       "ir_source_url": "https://investor.marvell.com/",
-      "source": "investor_relations",
-      "sector": "TMT"
-    },
-    {
-      "company": "Tower Semiconductor",
-      "symbol": "TSEM",
-      "date": "2027-01-06",
-      "bmo_amc": "TBD",
-      "nasdaq_time_label": null,
-      "yahoo_time_label": null,
-      "ir_time_label": null,
-      "ir_source_url": "https://ir.towersemi.com/",
       "source": "investor_relations",
       "sector": "TMT"
     },
@@ -73,20 +37,17 @@
       "sector": "TMT"
     }
   ],
-  "count": 6,
+  "count": 3,
   "missingPublic": [
     "CDPQ",
     "CPPIB"
   ],
   "tickerCount": 570,
-  "generatedAt": "2026-12-28T01:55:28Z",
+  "generatedAt": "2026-12-28T12:05:09Z",
   "irCompanies": [
     "Applied Digital",
     "Constellation Brands",
-    "Expand Energy",
-    "Marvell",
-    "Ralph Lauren Corp",
-    "Tower Semiconductor"
+    "Marvell"
   ],
   "fallbackCompanies": [],
   "week": {
