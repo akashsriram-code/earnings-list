@@ -1,18 +1,6 @@
 {
   "records": [
     {
-      "company": "T-Mobile US",
-      "symbol": "TMUS",
-      "date": "2027-01-28",
-      "bmo_amc": "4:30 PM EST",
-      "nasdaq_time_label": null,
-      "yahoo_time_label": null,
-      "ir_time_label": "4:30 PM EST",
-      "ir_source_url": "https://investor.t-mobile.com/",
-      "source": "investor_relations",
-      "sector": "TMT"
-    },
-    {
       "company": "UPS",
       "symbol": "UPS",
       "date": "2027-01-26",
@@ -35,17 +23,42 @@
       "ir_source_url": "https://investors.southwest.com/",
       "source": "investor_relations",
       "sector": "Manufacturing"
+    },
+    {
+      "company": "Synchrony Financial",
+      "symbol": "SYF",
+      "date": "2027-01-27",
+      "bmo_amc": "8:00 AM EST",
+      "nasdaq_time_label": null,
+      "yahoo_time_label": null,
+      "ir_time_label": "8:00 AM EST",
+      "ir_source_url": "https://investors.synchrony.com/",
+      "source": "investor_relations",
+      "sector": "Finance"
+    },
+    {
+      "company": "T-Mobile US",
+      "symbol": "TMUS",
+      "date": "2027-01-28",
+      "bmo_amc": "4:30 PM EST",
+      "nasdaq_time_label": null,
+      "yahoo_time_label": null,
+      "ir_time_label": "4:30 PM EST",
+      "ir_source_url": "https://investor.t-mobile.com/",
+      "source": "investor_relations",
+      "sector": "TMT"
     }
   ],
-  "count": 3,
+  "count": 4,
   "missingPublic": [
     "CDPQ",
     "CPPIB"
   ],
   "tickerCount": 570,
-  "generatedAt": "2026-12-30T22:36:55Z",
+  "generatedAt": "2026-12-31T03:06:13Z",
   "irCompanies": [
     "Southwest Airlines Co",
+    "Synchrony Financial",
     "T-Mobile US",
     "UPS"
   ],

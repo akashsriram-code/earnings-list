@@ -1,13 +1,27 @@
 {
-  "records": [],
-  "count": 0,
+  "records": [
+    {
+      "company": "Synchrony Financial",
+      "symbol": "SYF",
+      "date": "2027-01-27",
+      "bmo_amc": "8:00 AM EST",
+      "nasdaq_time_label": null,
+      "yahoo_time_label": null,
+      "ir_time_label": "8:00 AM EST",
+      "ir_source_url": "https://investors.synchrony.com/",
+      "source": "investor_relations"
+    }
+  ],
+  "count": 1,
   "missingPublic": [
     "CDPQ",
     "CPPIB"
   ],
   "tickerCount": 85,
-  "generatedAt": "2026-12-30T22:36:55Z",
-  "irCompanies": [],
+  "generatedAt": "2026-12-31T03:06:13Z",
+  "irCompanies": [
+    "Synchrony Financial"
+  ],
   "fallbackCompanies": [],
   "week": {
     "id": "2027-01-25",
