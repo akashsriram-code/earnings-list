@@ -1,6 +1,18 @@
 {
   "records": [
     {
+      "company": "Host Hotels & Resorts Inc",
+      "symbol": "HST",
+      "date": "2027-02-11",
+      "bmo_amc": "TBD",
+      "nasdaq_time_label": null,
+      "yahoo_time_label": null,
+      "ir_time_label": null,
+      "ir_source_url": "https://www.hosthotels.com/investor-relations/investor-overview",
+      "source": "investor_relations",
+      "sector": "Manufacturing"
+    },
+    {
       "company": "Kimco Realty Corp",
       "symbol": "KIM",
       "date": "2027-02-11",
@@ -25,14 +37,15 @@
       "sector": "TMT"
     }
   ],
-  "count": 2,
+  "count": 3,
   "missingPublic": [
     "CDPQ",
     "CPPIB"
   ],
   "tickerCount": 570,
-  "generatedAt": "2027-01-02T11:25:59Z",
+  "generatedAt": "2027-01-02T19:19:29Z",
   "irCompanies": [
+    "Host Hotels & Resorts Inc",
     "Kimco Realty Corp",
     "Zebra Technologies"
   ],

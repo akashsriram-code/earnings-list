@@ -1,6 +1,30 @@
 {
   "records": [
     {
+      "company": "WW Grainger Inc",
+      "symbol": "GWW",
+      "date": "2027-02-02",
+      "bmo_amc": "10:00 A.M. CT",
+      "nasdaq_time_label": null,
+      "yahoo_time_label": null,
+      "ir_time_label": "10:00 a.m. CT",
+      "ir_source_url": "https://invest.grainger.com/home/default.aspx",
+      "source": "investor_relations",
+      "sector": "Manufacturing"
+    },
+    {
+      "company": "Waste Management Inc",
+      "symbol": "WM",
+      "date": "2027-02-04",
+      "bmo_amc": "10:00 AM EST",
+      "nasdaq_time_label": null,
+      "yahoo_time_label": null,
+      "ir_time_label": "10:00 AM EST",
+      "ir_source_url": "https://investors.wm.com/",
+      "source": "investor_relations",
+      "sector": "Manufacturing"
+    },
+    {
       "company": "Merck",
       "symbol": "MRK",
       "date": "2027-02-02",
@@ -23,31 +47,20 @@
       "ir_source_url": "https://www.elcompanies.com/en/investors",
       "source": "investor_relations",
       "sector": "Consumer"
-    },
-    {
-      "company": "WW Grainger Inc",
-      "symbol": "GWW",
-      "date": "2027-02-02",
-      "bmo_amc": "10:00 A.M. CT",
-      "nasdaq_time_label": null,
-      "yahoo_time_label": null,
-      "ir_time_label": "10:00 a.m. CT",
-      "ir_source_url": "https://invest.grainger.com/home/default.aspx",
-      "source": "investor_relations",
-      "sector": "Manufacturing"
     }
   ],
-  "count": 3,
+  "count": 4,
   "missingPublic": [
     "CDPQ",
     "CPPIB"
   ],
   "tickerCount": 570,
-  "generatedAt": "2027-01-02T11:24:15Z",
+  "generatedAt": "2027-01-02T19:17:46Z",
   "irCompanies": [
     "Estee Lauder",
     "Merck",
-    "WW Grainger Inc"
+    "WW Grainger Inc",
+    "Waste Management Inc"
   ],
   "fallbackCompanies": [],
   "week": {
