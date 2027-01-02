@@ -1,18 +1,6 @@
 {
   "records": [
     {
-      "company": "WW Grainger Inc",
-      "symbol": "GWW",
-      "date": "2027-02-02",
-      "bmo_amc": "10:00 A.M. CT",
-      "nasdaq_time_label": null,
-      "yahoo_time_label": null,
-      "ir_time_label": "10:00 a.m. CT",
-      "ir_source_url": "https://invest.grainger.com/home/default.aspx",
-      "source": "investor_relations",
-      "sector": "Manufacturing"
-    },
-    {
       "company": "Merck",
       "symbol": "MRK",
       "date": "2027-02-02",
@@ -35,6 +23,18 @@
       "ir_source_url": "https://www.elcompanies.com/en/investors",
       "source": "investor_relations",
       "sector": "Consumer"
+    },
+    {
+      "company": "WW Grainger Inc",
+      "symbol": "GWW",
+      "date": "2027-02-02",
+      "bmo_amc": "10:00 A.M. CT",
+      "nasdaq_time_label": null,
+      "yahoo_time_label": null,
+      "ir_time_label": "10:00 a.m. CT",
+      "ir_source_url": "https://invest.grainger.com/home/default.aspx",
+      "source": "investor_relations",
+      "sector": "Manufacturing"
     }
   ],
   "count": 3,
@@ -43,7 +43,7 @@
     "CPPIB"
   ],
   "tickerCount": 570,
-  "generatedAt": "2027-01-02T03:25:54Z",
+  "generatedAt": "2027-01-02T11:24:15Z",
   "irCompanies": [
     "Estee Lauder",
     "Merck",
